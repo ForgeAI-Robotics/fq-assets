@@ -157,3 +157,7 @@ Eight textured Google scans (five backpacks, three small carry bags), with USD/M
 ## Airport supporting assets
 
 Six Fuel bags, three passenger/bag assemblies, native MuJoCo flexible sampling sheet and hinged supply box. [Details and limits](docs/airport_supporting_assets.md). Airport scene version unchanged.
+
+## G1/O6 Isaac Sim 桌面检查场景
+
+[场景与启动说明](scenes/fq/g1_o6_tabletop_isaac/README.md)提供 G1/O6、三台 D435i、圆桌、可乐和篮子的独立快照，包含修正装配、光心/光轴及真机外观近似材质。大型文件需 Git LFS；已验证静态加载与相机渲染，不包含抓放策略或 Isaac Lab 训练环境。

@@ -1,0 +1,7 @@
+runtime/
+logs/
+__pycache__/
+*.pyc
+generated/open_validation.json
+generated/viewport_validation.json
+generated/configuration/g1_o6_v018_base.usd

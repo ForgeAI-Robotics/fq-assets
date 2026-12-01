@@ -1,0 +1,2 @@
+See README.md for portable setup, Git LFS hydration, viewer commands and validation.
+USD entry: generated/g1_o6_white_table_basket.usda

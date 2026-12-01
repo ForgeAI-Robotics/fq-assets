@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "unchanged_existing_attributes": 11144,
+  "differences": [],
+  "g1_material_meshes": 34,
+  "valid_face_partitions": [
+    "/World/Robot/pelvis/left_hip_yaw_link/visuals/left_hip_yaw_link/left_hip_yaw_link",
+    "/World/Robot/pelvis/right_hip_yaw_link/visuals/right_hip_yaw_link/right_hip_yaw_link",
+    "/World/Robot/pelvis/left_shoulder_yaw_link/visuals/left_shoulder_yaw_link/left_shoulder_yaw_link",
+    "/World/Robot/pelvis/left_elbow_link/visuals/left_elbow_link/left_elbow_link",
+    "/World/Robot/pelvis/right_shoulder_yaw_link/visuals/right_shoulder_yaw_link/right_shoulder_yaw_link",
+    "/World/Robot/pelvis/right_elbow_link/visuals/right_elbow_link/right_elbow_link"
+  ],
+  "unresolved_dependencies": []
+}

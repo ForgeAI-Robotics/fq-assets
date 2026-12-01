@@ -1,0 +1,204 @@
+{
+  "left": {
+    "source": "unitree-g1-docking-cameras-1-left-fix_mirrored_closed.usdz",
+    "sha256": "dd133f18580402fd03036b901b42bff01b4c8da5e05425692922c789449289c6",
+    "source_meters_per_unit": 0.001,
+    "rotation": [
+      [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      [
+        -0.0,
+        -0.0,
+        -1.0
+      ]
+    ],
+    "translation_m": [
+      0.053530534356587826,
+      0.0030371065065264713,
+      0.000872911320480406
+    ],
+    "derived_mesh": "o6_left_camera_bracket_two_piece.stl",
+    "alignment": "Hole-axis registration; corrected 180-degree rotation around wrist Y; source geometry unchanged.",
+    "derived_sha256": "edb8f191ddcea480a27ff03608881302de679aa64aea0f12a0525f79fd7b294e",
+    "triangle_count": 21126,
+    "bounds_m": [
+      [
+        0.032999995797627864,
+        -0.03877190876752138,
+        -0.026319519175735415
+      ],
+      [
+        0.058499995916837154,
+        0.014000000469386579,
+        0.042694634304794365
+      ]
+    ],
+    "pre_pairing_rotation": [
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "pre_pairing_translation_m": [
+      0.03796946108341217,
+      0.0030371065065264713,
+      -0.000879441760480406
+    ],
+    "pairing_correction": {
+      "rotation": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "translation_m": [
+        0.09149999544,
+        0,
+        -6.5304400000000004e-06
+      ],
+      "basis": "Match 3 mm transverse bores at X=54.499995 mm and Z=+/-11 mm, preserve flange and hand poses."
+    },
+    "flange_fit": {
+      "source": "assets/fq/robots/g1_o6/meshes/o6_left_hand_transfer_flange_two_piece.stl",
+      "source_sha256": "6f6fe60c87f43a0411f6abd10bc9d4eb003d70fa640f73a692a75b0683bd7a91",
+      "derived_mesh": "o6_left_hand_transfer_flange_fitted.stl",
+      "derived_sha256": "0d8d555447db653601570bb682e3a1f0ff263e82a7e3b1f3163da87d81030542",
+      "max_relief_mm": 0.15,
+      "region": "tongue exterior |Z|>20 mm; tapered back to unchanged plate at X=59 mm",
+      "hole_geometry_unchanged": true,
+      "hand_mount_face_unchanged": true,
+      "scope": "derived simulation visual mesh clearance; not manufacturing CAD approval"
+    }
+  },
+  "right": {
+    "source": "unitree-g1-docking-cameras-1-right-fix.usdz",
+    "sha256": "9bd63295ca1f258e22a9eb9e92038c148cf0c9e043678757218e8747c5fcef10",
+    "source_meters_per_unit": 0.001,
+    "rotation": [
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        -0.0,
+        -1.0
+      ]
+    ],
+    "translation_m": [
+      0.03796945735787719,
+      -0.0030371065065264713,
+      0.0008729083218073077
+    ],
+    "derived_mesh": "o6_right_camera_bracket_two_piece.stl",
+    "alignment": "Hole-axis registration; corrected 180-degree rotation around wrist Y; source geometry unchanged.",
+    "derived_sha256": "6bcaf4fe11402a997455b9ff290b452b6b9286e210b3d979885f59be37d53ccd",
+    "triangle_count": 22445,
+    "bounds_m": [
+      [
+        0.032999995797627864,
+        -0.014000000469386579,
+        -0.026319522174408513
+      ],
+      [
+        0.058499995916837154,
+        0.03877190876752138,
+        0.04271071502346747
+      ]
+    ],
+    "pre_pairing_rotation": [
+      [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "pre_pairing_translation_m": [
+      0.053530538082122804,
+      -0.0030371065065264713,
+      -0.0008713999018073078
+    ],
+    "pairing_correction": {
+      "rotation": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "translation_m": [
+        0.09149999544,
+        0,
+        1.50842e-06
+      ],
+      "basis": "Match 3 mm transverse bores at X=54.499995 mm and Z=+/-11 mm, preserve flange and hand poses."
+    },
+    "flange_fit": {
+      "source": "assets/fq/robots/g1_o6/meshes/o6_right_hand_transfer_flange_two_piece.stl",
+      "source_sha256": "d7c5e34eee66df2b4405257ae89b2415ad1006f71345b1b4283bc3b7e7c72d8b",
+      "derived_mesh": "o6_right_hand_transfer_flange_fitted.stl",
+      "derived_sha256": "52b15efd8fd594e2f8558f20acad5015b296c19f143075d22d9a5bf5cc5df07d",
+      "max_relief_mm": 0.15,
+      "region": "tongue exterior |Z|>20 mm; tapered back to unchanged plate at X=59 mm",
+      "hole_geometry_unchanged": true,
+      "hand_mount_face_unchanged": true,
+      "scope": "derived simulation visual mesh clearance; not manufacturing CAD approval"
+    }
+  }
+}

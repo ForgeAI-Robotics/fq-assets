@@ -1,0 +1,363 @@
+{
+  "source": "/home/lgj_4090/\u6587\u6863/sonic_wbc/sim2real/fq_assets_latest/assets/fq/robots/g1_o6/robot.xml",
+  "usd": "/home/lgj_4090/\u6587\u6863/sonic_wbc/sim2real/fq_assets_latest/generated/g1_o6_v018.usd",
+  "missing_joints": [],
+  "bracket_overrides": {
+    "left": {
+      "source": "unitree-g1-docking-cameras-1-left-fix_mirrored_closed.usdz",
+      "sha256": "dd133f18580402fd03036b901b42bff01b4c8da5e05425692922c789449289c6",
+      "source_meters_per_unit": 0.001,
+      "rotation": [
+        [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          -1.0
+        ]
+      ],
+      "translation_m": [
+        0.053530534356587826,
+        0.0030371065065264713,
+        0.000872911320480406
+      ],
+      "derived_mesh": "o6_left_camera_bracket_two_piece.stl",
+      "alignment": "Hole-axis registration; corrected 180-degree rotation around wrist Y; source geometry unchanged.",
+      "derived_sha256": "edb8f191ddcea480a27ff03608881302de679aa64aea0f12a0525f79fd7b294e",
+      "triangle_count": 21126,
+      "bounds_m": [
+        [
+          0.032999995797627864,
+          -0.03877190876752138,
+          -0.026319519175735415
+        ],
+        [
+          0.058499995916837154,
+          0.014000000469386579,
+          0.042694634304794365
+        ]
+      ],
+      "pre_pairing_rotation": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pre_pairing_translation_m": [
+        0.03796946108341217,
+        0.0030371065065264713,
+        -0.000879441760480406
+      ],
+      "pairing_correction": {
+        "rotation": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "translation_m": [
+          0.09149999544,
+          0,
+          -6.5304400000000004e-06
+        ],
+        "basis": "Match 3 mm transverse bores at X=54.499995 mm and Z=+/-11 mm, preserve flange and hand poses."
+      },
+      "flange_fit": {
+        "source": "assets/fq/robots/g1_o6/meshes/o6_left_hand_transfer_flange_two_piece.stl",
+        "source_sha256": "6f6fe60c87f43a0411f6abd10bc9d4eb003d70fa640f73a692a75b0683bd7a91",
+        "derived_mesh": "o6_left_hand_transfer_flange_fitted.stl",
+        "derived_sha256": "0d8d555447db653601570bb682e3a1f0ff263e82a7e3b1f3163da87d81030542",
+        "max_relief_mm": 0.15,
+        "region": "tongue exterior |Z|>20 mm; tapered back to unchanged plate at X=59 mm",
+        "hole_geometry_unchanged": true,
+        "hand_mount_face_unchanged": true,
+        "scope": "derived simulation visual mesh clearance; not manufacturing CAD approval"
+      }
+    },
+    "right": {
+      "source": "unitree-g1-docking-cameras-1-right-fix.usdz",
+      "sha256": "9bd63295ca1f258e22a9eb9e92038c148cf0c9e043678757218e8747c5fcef10",
+      "source_meters_per_unit": 0.001,
+      "rotation": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          -1.0
+        ]
+      ],
+      "translation_m": [
+        0.03796945735787719,
+        -0.0030371065065264713,
+        0.0008729083218073077
+      ],
+      "derived_mesh": "o6_right_camera_bracket_two_piece.stl",
+      "alignment": "Hole-axis registration; corrected 180-degree rotation around wrist Y; source geometry unchanged.",
+      "derived_sha256": "6bcaf4fe11402a997455b9ff290b452b6b9286e210b3d979885f59be37d53ccd",
+      "triangle_count": 22445,
+      "bounds_m": [
+        [
+          0.032999995797627864,
+          -0.014000000469386579,
+          -0.026319522174408513
+        ],
+        [
+          0.058499995916837154,
+          0.03877190876752138,
+          0.04271071502346747
+        ]
+      ],
+      "pre_pairing_rotation": [
+        [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pre_pairing_translation_m": [
+        0.053530538082122804,
+        -0.0030371065065264713,
+        -0.0008713999018073078
+      ],
+      "pairing_correction": {
+        "rotation": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "translation_m": [
+          0.09149999544,
+          0,
+          1.50842e-06
+        ],
+        "basis": "Match 3 mm transverse bores at X=54.499995 mm and Z=+/-11 mm, preserve flange and hand poses."
+      },
+      "flange_fit": {
+        "source": "assets/fq/robots/g1_o6/meshes/o6_right_hand_transfer_flange_two_piece.stl",
+        "source_sha256": "d7c5e34eee66df2b4405257ae89b2415ad1006f71345b1b4283bc3b7e7c72d8b",
+        "derived_mesh": "o6_right_hand_transfer_flange_fitted.stl",
+        "derived_sha256": "52b15efd8fd594e2f8558f20acad5015b296c19f143075d22d9a5bf5cc5df07d",
+        "max_relief_mm": 0.15,
+        "region": "tongue exterior |Z|>20 mm; tapered back to unchanged plate at X=59 mm",
+        "hole_geometry_unchanged": true,
+        "hand_mount_face_unchanged": true,
+        "scope": "derived simulation visual mesh clearance; not manufacturing CAD approval"
+      }
+    }
+  },
+  "head_center_override": {
+    "translation_torso_m": [
+      0.0,
+      0.037094718487973015,
+      0.0
+    ],
+    "shell_aabb_center_y_before_mm": -37.09471848797301,
+    "shell_aabb_center_y_after_mm": 0.0,
+    "height_and_rotation_preserved": true,
+    "housing_position_torso_m": [
+      0.04694487726299925,
+      0.0006843121609794653,
+      0.4009957193853557
+    ],
+    "head_T_slot": [
+      [
+        -0.041062263414941416,
+        0.7064995452806606,
+        0.7065212544867012,
+        0.04298137726299925
+      ],
+      [
+        0.9990406777704866,
+        0.018260959131492546,
+        0.039802782961562644,
+        0.0006843121609794653
+      ],
+      [
+        0.015218892309536325,
+        0.7074778653002636,
+        -0.7065716208757984,
+        0.4549957193853557
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "cut_box_min_m": [
+      -0.047,
+      -0.0145,
+      -0.0271
+    ],
+    "cut_box_max_m": [
+      0.047,
+      0.0145,
+      0.2
+    ],
+    "original_head_sha256": "005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411",
+    "visual_mesh": "head_camera_slot_centered.STL",
+    "visual_watertight": true,
+    "removed_volume_fraction": 0.05709439283574069,
+    "pocket_intersection_volume_m3": 3.776434234408742e-13,
+    "collision_meshes": [
+      "head_camera_slot_centered_collision_1.STL",
+      "head_camera_slot_centered_collision_2.STL",
+      "head_camera_slot_centered_collision_3.STL",
+      "head_camera_slot_centered_collision_4.STL",
+      "head_camera_slot_centered_collision_5.STL"
+    ],
+    "geometry_status": "derived simulation pocket, not a measured physical head modification",
+    "mesh_sha256": {
+      "head_camera_slot_centered.STL": "01c9d489f518ac359b3d6fbb378fe248afbfb7758a1efd9ca60b8245409c8cec",
+      "head_camera_slot_centered_collision_1.STL": "bffacb2e4feae388d4138371d760f46cef55a34085e07d599da86a5ba8863626",
+      "head_camera_slot_centered_collision_2.STL": "bcd456c5ca8bddb5b16b96f3ee9bc2433c6a6915858528ec23985e07d393bfba",
+      "head_camera_slot_centered_collision_3.STL": "93909e0cbd8e1cc45b185b0396373ef7f5845ee2c6071a90f2ed6e7aa59299a8",
+      "head_camera_slot_centered_collision_4.STL": "ad52aa40c9f4708c702745ea304bccd9194af4875b90a9fbbbec49a54b183ccf",
+      "head_camera_slot_centered_collision_5.STL": "09b5b93f4813ba84bcfaf3ea09cad050c4632b25123d3bd6bd6db3c3f9c34f9e"
+    }
+  },
+  "optics_profile": {
+    "model": "D435i",
+    "status": "official nominal simulation geometry; not per-device calibrated extrinsics",
+    "housing_frame": "official D435 DAE mesh frame, front aluminium plane Z=0, +Z outward",
+    "centers_housing_m": {
+      "rgb": [
+        0.0325,
+        0,
+        -0.0043
+      ],
+      "depth": [
+        0.0175,
+        0,
+        -0.0043
+      ],
+      "ir2": [
+        -0.0325,
+        0,
+        -0.0043
+      ]
+    },
+    "optical_rotation_housing": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "gl_rotation_housing": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ]
+    ],
+    "stereo_baseline_m": 0.05,
+    "rgb_to_depth_lateral_offset_m": 0.015,
+    "sources": {
+      "urdf": "https://github.com/realsenseai/realsense-ros/blob/ros2-master/realsense2_description/urdf/_d435.urdf.xacro",
+      "datasheet": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf"
+    },
+    "urdf_sha256": "ae3f57e8d38b3a6d5cc9de059e4afe545e4b895717d638b75d2ad0642cfb7f1b",
+    "depth_zero_note": "4.2 mm behind front glass; glass 0.1 mm behind aluminium face. RGB shares this nominal depth only in URDF simulation model.",
+    "intrinsics_status": "existing reference intrinsics preserved; no live per-device calibration obtained"
+  },
+  "wrist_camera_mount": {
+    "face": "corrected plate forward face",
+    "rear_clearance_mm": 0.02,
+    "nominal_front": "wrist +X",
+    "handeye_calibrated": false
+  },
+  "hand_seating_inward_shift_m": 0.002,
+  "wrist_mount_local_x_shift_m": -0.004699802571535111,
+  "wrist_mount_measured_ab_gap_mm": 3.2,
+  "wrist_mount_target_signed_ab_mm": 3.29999544,
+  "wrist_mount_extra_inward_adjustment_mm": 1.0,
+  "wrist_mount_gap_validated": false,
+  "wrist_mount_adjustment_status": "hole_registered_bracket_orientation_corrected",
+  "meshes": 238,
+  "rigid_bodies": 73,
+  "colliders": 128,
+  "physics_task_validated": false
+}

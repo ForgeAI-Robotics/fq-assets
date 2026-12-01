@@ -1,0 +1,39 @@
+{
+  "datum_definition": "Measure the two identified datum planes in the composed USD, in wrist axes.\nA: silver wrist distal annular end face (source X=41.5 mm).\nB: tracked bracket shoulder (old source X=42 mm, area ~702 mm\u00b2); after\norientation correction this is no longer the old wrist-facing datum.\nReport signed B-A and absolute axial plane distance, not collision clearance.\n",
+  "sides": {
+    "left": {
+      "A": {
+        "mesh": "/World/Robot/pelvis/left_wrist_yaw_link/visuals/left_wrist_yaw_link/left_wrist_yaw_link",
+        "x_mm": 41.50019958615303,
+        "area_mm2": 1190.1397572589067,
+        "triangle_count": 42
+      },
+      "B": {
+        "mesh": "/World/Robot/pelvis/left_o6_camera_bracket_link/visuals/o6_left_camera_bracket_two_piece/o6_left_camera_bracket_two_piece",
+        "x_mm": 44.80018466711046,
+        "area_mm2": 702.41130697352,
+        "triangle_count": 38
+      },
+      "signed_B_minus_A_mm": 3.299985080957427,
+      "axial_plane_distance_mm": 3.299985080957427,
+      "target_minus_measured_mm": 1.035904257307152e-05
+    },
+    "right": {
+      "A": {
+        "mesh": "/World/Robot/pelvis/right_wrist_yaw_link/visuals/right_wrist_yaw_link/right_wrist_yaw_link",
+        "x_mm": 41.50019958615303,
+        "area_mm2": 1190.4181579793658,
+        "triangle_count": 44
+      },
+      "B": {
+        "mesh": "/World/Robot/pelvis/right_o6_camera_bracket_link/visuals/o6_right_camera_bracket_two_piece/o6_right_camera_bracket_two_piece",
+        "x_mm": 44.80018466711043,
+        "area_mm2": 702.4113038489286,
+        "triangle_count": 38
+      },
+      "signed_B_minus_A_mm": 3.2999850809573985,
+      "axial_plane_distance_mm": 3.2999850809573985,
+      "target_minus_measured_mm": 1.0359042601493229e-05
+    }
+  }
+}

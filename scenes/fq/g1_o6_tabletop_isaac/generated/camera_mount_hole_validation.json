@@ -1,0 +1,295 @@
+{
+  "scene": "generated/g1_o6_white_table_basket.usda",
+  "scene_layer_sha256": "3a4c71d51a5cf9a21dcb524b8250f4c754f19acad28ddf0fc2f145fde36bce78",
+  "method": "Actual composed USD meshes transformed into bracket-link frame. Camera bore circle fits across depth; threaded bracket bore axis estimated from the boundary envelope over 71 cross-sections, not a single threaded cross-section centroid. Distances in mm; no real-hardware metrology or fastener specification inferred.",
+  "summary": {
+    "left": {
+      "camera_hole_pitch_mm": 44.99999999266631,
+      "bracket_hole_pitch_mm": 44.99999922700226,
+      "hole_pairs": [
+        {
+          "transverse_center_offset_mm": 0.015236524546057596,
+          "camera_axis_to_mount_x_deg": 0.010305141735102859,
+          "camera_diameter_mm": 2.4995908528847526,
+          "bracket_sampled_radial_diameter_range_mm": [
+            2.974254998825123,
+            3.541270959566957
+          ]
+        },
+        {
+          "transverse_center_offset_mm": 0.017080858640970753,
+          "camera_axis_to_mount_x_deg": 0.010287012831721995,
+          "camera_diameter_mm": 2.499590455049438,
+          "bracket_sampled_radial_diameter_range_mm": [
+            2.9742553530780023,
+            3.5412720257806547
+          ]
+        }
+      ],
+      "max_center_offset_mm": 0.017080858640970753
+    },
+    "right": {
+      "camera_hole_pitch_mm": 44.99999999267169,
+      "bracket_hole_pitch_mm": 45.00000015832484,
+      "hole_pairs": [
+        {
+          "transverse_center_offset_mm": 0.010551003586510671,
+          "camera_axis_to_mount_x_deg": 0.011715255001690371,
+          "camera_diameter_mm": 2.499591225908573,
+          "bracket_sampled_radial_diameter_range_mm": [
+            2.9742524919540956,
+            3.54127072263121
+          ]
+        },
+        {
+          "transverse_center_offset_mm": 0.013068300074106181,
+          "camera_axis_to_mount_x_deg": 0.011717135602823833,
+          "camera_diameter_mm": 2.4995914635738563,
+          "bracket_sampled_radial_diameter_range_mm": [
+            2.9742558370512824,
+            3.5412710780349164
+          ]
+        }
+      ],
+      "max_center_offset_mm": 0.013068300074106181
+    }
+  },
+  "cross_section_measurements": {
+    "left": {
+      "camera": [
+        {
+          "envelope_center_yz_mm": [
+            -33.78190996864208,
+            -7.300550832959121
+          ],
+          "envelope_diameter_yz_mm": [
+            2.500233782298011,
+            2.500078893184879
+          ],
+          "circle_fit_mean_yz_mm": [
+            -33.78189639560464,
+            -7.300515179365677
+          ],
+          "circle_fit_range_yz_mm": [
+            0.0002605713187264769,
+            1.9827152527795988e-05
+          ],
+          "mean_diameter_mm": 2.4995908528847526,
+          "sections": 16,
+          "radial_diameter_range_mm": [
+            2.498662107888311,
+            2.5005958855104393
+          ],
+          "fitted_axis_slope_yz": [
+            -0.0001793154286579194,
+            -1.3968280502659732e-05
+          ]
+        },
+        {
+          "envelope_center_yz_mm": [
+            -33.78454361581123,
+            37.69944908263945
+          ],
+          "envelope_diameter_yz_mm": [
+            2.5002338741740573,
+            2.5000788931848774
+          ],
+          "circle_fit_mean_yz_mm": [
+            -33.78453048373811,
+            37.69948498823844
+          ],
+          "circle_fit_range_yz_mm": [
+            0.00026269322184191424,
+            1.8516176780281057e-05
+          ],
+          "mean_diameter_mm": 2.499590455049438,
+          "sections": 16,
+          "radial_diameter_range_mm": [
+            2.4986635203846883,
+            2.5005964177853155
+          ],
+          "fitted_axis_slope_yz": [
+            -0.00017909180052377374,
+            -1.2710039236787949e-05
+          ]
+        }
+      ],
+      "bracket": [
+        {
+          "envelope_center_yz_mm": [
+            -33.77190791070461,
+            -7.289056899026036
+          ],
+          "envelope_diameter_yz_mm": [
+            3.541264683008194,
+            3.541266079992056
+          ],
+          "circle_fit_mean_yz_mm": [
+            -33.770790978732805,
+            -7.286064884418826
+          ],
+          "circle_fit_range_yz_mm": [
+            0.2801812546727547,
+            0.28583092064747007
+          ],
+          "mean_diameter_mm": 3.224993341067206,
+          "sections": 71,
+          "radial_diameter_range_mm": [
+            2.974254998825123,
+            3.541270959566957
+          ],
+          "fitted_axis_slope_yz": [
+            0.0017690314643410247,
+            -0.001880484164399538
+          ]
+        },
+        {
+          "envelope_center_yz_mm": [
+            -33.77190791070461,
+            37.71094232797623
+          ],
+          "envelope_diameter_yz_mm": [
+            3.541264683008194,
+            3.5412684082984924
+          ],
+          "circle_fit_mean_yz_mm": [
+            -33.77319560483036,
+            37.71398937345121
+          ],
+          "circle_fit_range_yz_mm": [
+            0.2803274930767259,
+            0.28587542228232365
+          ],
+          "mean_diameter_mm": 3.2249745420028533,
+          "sections": 71,
+          "radial_diameter_range_mm": [
+            2.9742553530780023,
+            3.5412720257806547
+          ],
+          "fitted_axis_slope_yz": [
+            0.0016401427660472545,
+            0.0019053195857096682
+          ]
+        }
+      ]
+    },
+    "right": {
+      "camera": [
+        {
+          "envelope_center_yz_mm": [
+            33.781878247944064,
+            -7.29251165649504
+          ],
+          "envelope_diameter_yz_mm": [
+            2.5001794198994602,
+            2.500078893184879
+          ],
+          "circle_fit_mean_yz_mm": [
+            33.78191897668341,
+            -7.292476087608054
+          ],
+          "circle_fit_range_yz_mm": [
+            0.0002964957825142278,
+            1.904703691479881e-05
+          ],
+          "mean_diameter_mm": 2.499591225908573,
+          "sections": 16,
+          "radial_diameter_range_mm": [
+            2.4986052760084143,
+            2.5004253900597986
+          ],
+          "fitted_axis_slope_yz": [
+            0.00020405090685270114,
+            -1.308114827006375e-05
+          ]
+        },
+        {
+          "envelope_center_yz_mm": [
+            33.784511986989266,
+            37.70748825910353
+          ],
+          "envelope_diameter_yz_mm": [
+            2.5001795117754995,
+            2.5000788931848774
+          ],
+          "circle_fit_mean_yz_mm": [
+            33.78455258577326,
+            37.707524553620225
+          ],
+          "circle_fit_range_yz_mm": [
+            0.0002960714280675347,
+            1.8727136726681692e-05
+          ],
+          "mean_diameter_mm": 2.4995914635738563,
+          "sections": 16,
+          "radial_diameter_range_mm": [
+            2.498606473132594,
+            2.5004268503240112
+          ],
+          "fitted_axis_slope_yz": [
+            0.00020409250824657128,
+            -1.2944522999741237e-05
+          ]
+        }
+      ],
+      "bracket": [
+        {
+          "envelope_center_yz_mm": [
+            33.77190791070461,
+            -7.28905969299376
+          ],
+          "envelope_diameter_yz_mm": [
+            3.541264683008194,
+            3.541266079992056
+          ],
+          "circle_fit_mean_yz_mm": [
+            33.7706209864696,
+            -7.285869942962449
+          ],
+          "circle_fit_range_yz_mm": [
+            0.28154393451612236,
+            0.2857055684074794
+          ],
+          "mean_diameter_mm": 3.2249502082797146,
+          "sections": 71,
+          "radial_diameter_range_mm": [
+            2.9742524919540956,
+            3.54127072263121
+          ],
+          "fitted_axis_slope_yz": [
+            -0.001622108954060825,
+            -0.0019503220747424258
+          ]
+        },
+        {
+          "envelope_center_yz_mm": [
+            33.77190791070461,
+            37.71094046533108
+          ],
+          "envelope_diameter_yz_mm": [
+            3.541264683008194,
+            3.541264683008194
+          ],
+          "circle_fit_mean_yz_mm": [
+            33.773145665707716,
+            37.71409868801991
+          ],
+          "circle_fit_range_yz_mm": [
+            0.28149676694452097,
+            0.2848412757523775
+          ],
+          "mean_diameter_mm": 3.225056508149107,
+          "sections": 71,
+          "radial_diameter_range_mm": [
+            2.9742558370512824,
+            3.5412710780349164
+          ],
+          "fitted_axis_slope_yz": [
+            -0.0015934081620706546,
+            0.0018901499709081248
+          ]
+        }
+      ]
+    }
+  }
+}

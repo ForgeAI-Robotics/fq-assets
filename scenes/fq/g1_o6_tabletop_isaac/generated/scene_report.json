@@ -1,0 +1,2369 @@
+{
+  "scene": "/home/lgj_4090/\u6587\u6863/sonic_wbc/migration_packages/fq_assets_upload_20261201/scenes/fq/g1_o6_tabletop_isaac/generated/g1_o6_white_table_basket.usda",
+  "sources": {
+    "Robot": [
+      "generated/g1_o6_v018.usd",
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "RoundTable": [
+      "assets/fq/tabletop/isaac/round_table.usd",
+      [
+        0.7,
+        0,
+        0
+      ]
+    ],
+    "Coke": [
+      "assets/fq/tabletop/isaac/coke.usd",
+      [
+        0.53,
+        -0.13,
+        0.8227
+      ]
+    ],
+    "Basket": [
+      "assets/fq/photo_basket/basket.usd",
+      [
+        0.77,
+        0.09,
+        0.75
+      ]
+    ]
+  },
+  "source_material_bindings_restored": [
+    {
+      "prim": "/World/Robot/pelvis/pelvis/visuals/pelvis",
+      "rgba": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/pelvis_contour_link/visuals/pelvis_contour_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_hip_pitch_link/visuals/left_hip_pitch_link",
+      "rgba": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_hip_roll_link/visuals/left_hip_roll_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_hip_yaw_link/visuals/left_hip_yaw_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_knee_link/visuals/left_knee_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_ankle_pitch_link/visuals/left_ankle_pitch_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_ankle_roll_link/visuals/left_ankle_roll_link",
+      "rgba": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_hip_pitch_link/visuals/right_hip_pitch_link",
+      "rgba": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_hip_roll_link/visuals/right_hip_roll_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_hip_yaw_link/visuals/right_hip_yaw_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_knee_link/visuals/right_knee_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_ankle_pitch_link/visuals/right_ankle_pitch_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_ankle_roll_link/visuals/right_ankle_roll_link",
+      "rgba": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/waist_yaw_link/visuals/waist_yaw_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/waist_roll_link/visuals/waist_roll_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/torso_link/visuals/torso_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/logo_link/visuals/logo_link",
+      "rgba": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/head_link/visuals/head_camera_slot",
+      "rgba": [
+        0.2,
+        0.2,
+        0.2,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/waist_support_link/visuals/waist_support_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_shoulder_pitch_link/visuals/left_shoulder_pitch_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_shoulder_roll_link/visuals/left_shoulder_roll_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_shoulder_yaw_link/visuals/left_shoulder_yaw_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_elbow_link/visuals/left_elbow_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_wrist_roll_link/visuals/left_wrist_roll_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_wrist_pitch_link/visuals/left_wrist_pitch_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_wrist_yaw_link/visuals/left_wrist_yaw_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_o6_camera_bracket_link/visuals/o6_left_camera_bracket_two_piece",
+      "rgba": [
+        0.95,
+        0.95,
+        0.95,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_o6_hand_transfer_flange_link/visuals/o6_left_hand_transfer_flange_two_piece",
+      "rgba": [
+        0.95,
+        0.95,
+        0.95,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_o6_hand_base_link/visuals/o6_left_hand_base_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_o6_thumb_metacarpals_base2/visuals/o6_left_thumb_metacarpals_base2",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_o6_thumb_metacarpals/visuals/o6_left_thumb_metacarpals",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_o6_thumb_distal/visuals/o6_left_thumb_distal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_o6_index_proximal/visuals/o6_left_index_proximal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_o6_index_distal/visuals/o6_left_index_distal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_o6_middle_proximal/visuals/o6_left_middle_proximal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_o6_middle_distal/visuals/o6_left_middle_distal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_o6_ring_proximal/visuals/o6_left_ring_proximal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_o6_ring_distal/visuals/o6_left_ring_distal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_o6_pinky_proximal/visuals/o6_left_pinky_proximal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/left_o6_pinky_distal/visuals/o6_left_pinky_distal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_00_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_01_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_02_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_03_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_04_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_05_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_06_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_07_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_08_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_09_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_10_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_11_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_12_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_12_1",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_12_2",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_13_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_14_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_15_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_16_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_17_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_shoulder_pitch_link/visuals/right_shoulder_pitch_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_shoulder_roll_link/visuals/right_shoulder_roll_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_shoulder_yaw_link/visuals/right_shoulder_yaw_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_elbow_link/visuals/right_elbow_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_wrist_roll_link/visuals/right_wrist_roll_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_wrist_pitch_link/visuals/right_wrist_pitch_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_wrist_yaw_link/visuals/right_wrist_yaw_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_o6_camera_bracket_link/visuals/o6_right_camera_bracket_two_piece",
+      "rgba": [
+        0.95,
+        0.95,
+        0.95,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_o6_hand_transfer_flange_link/visuals/o6_right_hand_transfer_flange_two_piece",
+      "rgba": [
+        0.95,
+        0.95,
+        0.95,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_o6_hand_base_link/visuals/o6_right_hand_base_link",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_o6_thumb_metacarpals_base2/visuals/o6_right_thumb_metacarpals_base2",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_o6_thumb_metacarpals/visuals/o6_right_thumb_metacarpals",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_o6_thumb_distal/visuals/o6_right_thumb_distal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_o6_index_proximal/visuals/o6_right_index_proximal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_o6_index_distal/visuals/o6_right_index_distal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_o6_middle_proximal/visuals/o6_right_middle_proximal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_o6_middle_distal/visuals/o6_right_middle_distal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_o6_ring_proximal/visuals/o6_right_ring_proximal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_o6_ring_distal/visuals/o6_right_ring_distal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_o6_pinky_proximal/visuals/o6_right_pinky_proximal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/right_o6_pinky_distal/visuals/o6_right_pinky_distal",
+      "rgba": [
+        0.7,
+        0.7,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_00_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_01_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_02_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_03_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_04_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_05_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_06_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_07_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_08_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_09_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_10_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_11_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_12_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_12_1",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_12_2",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_13_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_14_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_15_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_16_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_17_0",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_00",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_01",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_02",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_03",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_04",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_05",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_06",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_07",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_08",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_09",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_10",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_11",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_12",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_13",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_14",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_15",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_16",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/d435i_visual_15_0",
+      "rgba": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/d435i_visual_16_0",
+      "rgba": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_19",
+      "rgba": [
+        0.749019607843,
+        0.749019607843,
+        0.749019607843,
+        1.0
+      ]
+    }
+  ],
+  "inspection_cameras": {
+    "optics_head": {
+      "prim": "/World/Cameras/optics_head",
+      "resolution": [
+        1280,
+        960
+      ]
+    },
+    "optics_left": {
+      "prim": "/World/Cameras/optics_left",
+      "resolution": [
+        1280,
+        960
+      ]
+    },
+    "optics_right": {
+      "prim": "/World/Cameras/optics_right",
+      "resolution": [
+        1280,
+        960
+      ]
+    },
+    "appearance_front": {
+      "prim": "/World/Cameras/appearance_front",
+      "resolution": [
+        1280,
+        1280
+      ]
+    },
+    "appearance_side": {
+      "prim": "/World/Cameras/appearance_side",
+      "resolution": [
+        1280,
+        1280
+      ]
+    },
+    "appearance_back": {
+      "prim": "/World/Cameras/appearance_back",
+      "resolution": [
+        1280,
+        1280
+      ]
+    },
+    "mount_left": {
+      "prim": "/World/Cameras/mount_left",
+      "resolution": [
+        1280,
+        960
+      ]
+    },
+    "mount_right": {
+      "prim": "/World/Cameras/mount_right",
+      "resolution": [
+        1280,
+        960
+      ]
+    },
+    "mount_head": {
+      "prim": "/World/Cameras/mount_head",
+      "resolution": [
+        1280,
+        960
+      ]
+    }
+  },
+  "optical_frames": {
+    "head": {
+      "rgb": {
+        "prim": "/World/Robot/pelvis/d435i_head_housing/d435i_head_rgb",
+        "guide": "/World/Robot/pelvis/d435i_head_housing/d435i_head_rgb/OpticalGuide",
+        "center_housing_m": [
+          0.0325,
+          0,
+          -0.0043
+        ],
+        "color": [
+          0.1,
+          1,
+          0.15
+        ],
+        "axis_length_m": 0.08,
+        "center_radius_m": 0.001
+      },
+      "depth": {
+        "prim": "/World/Robot/pelvis/d435i_head_housing/d435i_head_depth",
+        "guide": "/World/Robot/pelvis/d435i_head_housing/d435i_head_depth/OpticalGuide",
+        "center_housing_m": [
+          0.0175,
+          0,
+          -0.0043
+        ],
+        "color": [
+          0.05,
+          0.7,
+          1
+        ],
+        "axis_length_m": 0.08,
+        "center_radius_m": 0.001
+      },
+      "ir2": {
+        "prim": "/World/Robot/pelvis/d435i_head_housing/d435i_head_ir2",
+        "guide": "/World/Robot/pelvis/d435i_head_housing/d435i_head_ir2/OpticalGuide",
+        "center_housing_m": [
+          -0.0325,
+          0,
+          -0.0043
+        ],
+        "color": [
+          1,
+          0.25,
+          0.8
+        ],
+        "axis_length_m": 0.08,
+        "center_radius_m": 0.001
+      }
+    },
+    "left": {
+      "rgb": {
+        "prim": "/World/Robot/pelvis/d435i_left_housing/d435i_left_rgb",
+        "guide": "/World/Robot/pelvis/d435i_left_housing/d435i_left_rgb/OpticalGuide",
+        "center_housing_m": [
+          0.0325,
+          0,
+          -0.0043
+        ],
+        "color": [
+          0.1,
+          1,
+          0.15
+        ],
+        "axis_length_m": 0.08,
+        "center_radius_m": 0.001
+      },
+      "depth": {
+        "prim": "/World/Robot/pelvis/d435i_left_housing/d435i_left_depth",
+        "guide": "/World/Robot/pelvis/d435i_left_housing/d435i_left_depth/OpticalGuide",
+        "center_housing_m": [
+          0.0175,
+          0,
+          -0.0043
+        ],
+        "color": [
+          0.05,
+          0.7,
+          1
+        ],
+        "axis_length_m": 0.08,
+        "center_radius_m": 0.001
+      },
+      "ir2": {
+        "prim": "/World/Robot/pelvis/d435i_left_housing/d435i_left_ir2",
+        "guide": "/World/Robot/pelvis/d435i_left_housing/d435i_left_ir2/OpticalGuide",
+        "center_housing_m": [
+          -0.0325,
+          0,
+          -0.0043
+        ],
+        "color": [
+          1,
+          0.25,
+          0.8
+        ],
+        "axis_length_m": 0.08,
+        "center_radius_m": 0.001
+      }
+    },
+    "right": {
+      "rgb": {
+        "prim": "/World/Robot/pelvis/d435i_right_housing/d435i_right_rgb",
+        "guide": "/World/Robot/pelvis/d435i_right_housing/d435i_right_rgb/OpticalGuide",
+        "center_housing_m": [
+          0.0325,
+          0,
+          -0.0043
+        ],
+        "color": [
+          0.1,
+          1,
+          0.15
+        ],
+        "axis_length_m": 0.08,
+        "center_radius_m": 0.001
+      },
+      "depth": {
+        "prim": "/World/Robot/pelvis/d435i_right_housing/d435i_right_depth",
+        "guide": "/World/Robot/pelvis/d435i_right_housing/d435i_right_depth/OpticalGuide",
+        "center_housing_m": [
+          0.0175,
+          0,
+          -0.0043
+        ],
+        "color": [
+          0.05,
+          0.7,
+          1
+        ],
+        "axis_length_m": 0.08,
+        "center_radius_m": 0.001
+      },
+      "ir2": {
+        "prim": "/World/Robot/pelvis/d435i_right_housing/d435i_right_ir2",
+        "guide": "/World/Robot/pelvis/d435i_right_housing/d435i_right_ir2/OpticalGuide",
+        "center_housing_m": [
+          -0.0325,
+          0,
+          -0.0043
+        ],
+        "color": [
+          1,
+          0.25,
+          0.8
+        ],
+        "axis_length_m": 0.08,
+        "center_radius_m": 0.001
+      }
+    }
+  },
+  "g1_appearance": {
+    "reference_pages": [
+      "https://www.unitree.com/g1/",
+      "https://shop.unitree.com/collections/humanoid-robot/products/unitree-g1",
+      "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.urdf"
+    ],
+    "reference_images": {
+      "unitree_g1_motion.jpg": "https://www.unitree.com/images/a20ba1ebc0724df8a8135744dee8bbea_2740x1720.jpg",
+      "unitree_g1_front.png": "https://www.unitree.com/images/87d23aa3708e4677aba22b14352bb779_2000x1470.png",
+      "unitree_g1_dimensions.jpg": "https://www.unitree.com/images/773f6a21c6764bc8bfd9da5f9d714ecf_3840x3600.jpg"
+    },
+    "calibration": "Visual approximation from official product imagery, not official paint codes or measured reflectance. sRGB base colors are converted to linear shader inputs. Original geometry, lights, exposure and O6 materials are preserved.",
+    "materials": {
+      "SilverShell": {
+        "srgb_hex": "#B8BDC2",
+        "metallic": 0.55,
+        "roughness": 0.44,
+        "linear_rgb": [
+          0.4793201831008268,
+          0.5088813208549338,
+          0.5394794890121072
+        ]
+      },
+      "HeadGraphite": {
+        "srgb_hex": "#24282D",
+        "metallic": 0.15,
+        "roughness": 0.32,
+        "linear_rgb": [
+          0.017641954488384078,
+          0.021219010376003555,
+          0.026241221894849898
+        ]
+      },
+      "DarkMechanism": {
+        "srgb_hex": "#25282C",
+        "metallic": 0.45,
+        "roughness": 0.34,
+        "linear_rgb": [
+          0.018500220128379697,
+          0.021219010376003555,
+          0.02518685962736163
+        ]
+      },
+      "MotorCover": {
+        "srgb_hex": "#25282C",
+        "metallic": 0.5,
+        "roughness": 0.28,
+        "linear_rgb": [
+          0.018500220128379697,
+          0.021219010376003555,
+          0.02518685962736163
+        ]
+      },
+      "FootRubber": {
+        "srgb_hex": "#191C20",
+        "metallic": 0.0,
+        "roughness": 0.65,
+        "linear_rgb": [
+          0.00972121732023785,
+          0.011612245179743885,
+          0.014443843596092545
+        ]
+      },
+      "Logo": {
+        "srgb_hex": "#292C30",
+        "metallic": 0.1,
+        "roughness": 0.4,
+        "linear_rgb": [
+          0.02217388479338738,
+          0.02518685962736163,
+          0.0295568344378088
+        ]
+      }
+    },
+    "bindings": [
+      {
+        "mesh": "/World/Robot/pelvis/pelvis/visuals/pelvis/pelvis",
+        "material": "DarkMechanism",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/pelvis_contour_link/visuals/pelvis_contour_link/pelvis_contour_link",
+        "material": "DarkMechanism",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/left_hip_pitch_link/visuals/left_hip_pitch_link/left_hip_pitch_link",
+        "material": "DarkMechanism",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/left_hip_roll_link/visuals/left_hip_roll_link/left_hip_roll_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/left_hip_yaw_link/visuals/left_hip_yaw_link/left_hip_yaw_link",
+        "material": "SilverShell",
+        "face_subsets": {
+          "G1MotorCover": 1174,
+          "G1Shell": 4750
+        },
+        "subset_rule": "separate inner knee motor cover component"
+      },
+      {
+        "mesh": "/World/Robot/pelvis/left_knee_link/visuals/left_knee_link/left_knee_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/left_ankle_pitch_link/visuals/left_ankle_pitch_link/left_ankle_pitch_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/left_ankle_roll_link/visuals/left_ankle_roll_link/left_ankle_roll_link",
+        "material": "FootRubber",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/right_hip_pitch_link/visuals/right_hip_pitch_link/right_hip_pitch_link",
+        "material": "DarkMechanism",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/right_hip_roll_link/visuals/right_hip_roll_link/right_hip_roll_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/right_hip_yaw_link/visuals/right_hip_yaw_link/right_hip_yaw_link",
+        "material": "SilverShell",
+        "face_subsets": {
+          "G1MotorCover": 1174,
+          "G1Shell": 4750
+        },
+        "subset_rule": "separate inner knee motor cover component"
+      },
+      {
+        "mesh": "/World/Robot/pelvis/right_knee_link/visuals/right_knee_link/right_knee_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/right_ankle_pitch_link/visuals/right_ankle_pitch_link/right_ankle_pitch_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/right_ankle_roll_link/visuals/right_ankle_roll_link/right_ankle_roll_link",
+        "material": "FootRubber",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/waist_yaw_link/visuals/waist_yaw_link/waist_yaw_link",
+        "material": "DarkMechanism",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/waist_roll_link/visuals/waist_roll_link/waist_roll_link",
+        "material": "DarkMechanism",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/torso_link/visuals/torso_link/torso_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/logo_link/visuals/logo_link/logo_link",
+        "material": "Logo",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/head_link/visuals/head_camera_slot/head_camera_slot",
+        "material": "HeadGraphite",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/waist_support_link/visuals/waist_support_link/waist_support_link",
+        "material": "DarkMechanism",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/left_shoulder_pitch_link/visuals/left_shoulder_pitch_link/left_shoulder_pitch_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/left_shoulder_roll_link/visuals/left_shoulder_roll_link/left_shoulder_roll_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/left_shoulder_yaw_link/visuals/left_shoulder_yaw_link/left_shoulder_yaw_link",
+        "material": "SilverShell",
+        "face_subsets": {
+          "G1MotorCover": 1948,
+          "G1Shell": 3034
+        },
+        "subset_rule": "separate inner elbow motor cover component"
+      },
+      {
+        "mesh": "/World/Robot/pelvis/left_elbow_link/visuals/left_elbow_link/left_elbow_link",
+        "material": "SilverShell",
+        "face_subsets": {
+          "G1MotorCover": 280,
+          "G1Shell": 1494
+        },
+        "subset_rule": "forearm motor cuff after existing local x=71 mm shoulder"
+      },
+      {
+        "mesh": "/World/Robot/pelvis/left_wrist_roll_link/visuals/left_wrist_roll_link/left_wrist_roll_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/left_wrist_pitch_link/visuals/left_wrist_pitch_link/left_wrist_pitch_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/left_wrist_yaw_link/visuals/left_wrist_yaw_link/left_wrist_yaw_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/right_shoulder_pitch_link/visuals/right_shoulder_pitch_link/right_shoulder_pitch_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/right_shoulder_roll_link/visuals/right_shoulder_roll_link/right_shoulder_roll_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/right_shoulder_yaw_link/visuals/right_shoulder_yaw_link/right_shoulder_yaw_link",
+        "material": "SilverShell",
+        "face_subsets": {
+          "G1MotorCover": 1966,
+          "G1Shell": 3032
+        },
+        "subset_rule": "separate inner elbow motor cover component"
+      },
+      {
+        "mesh": "/World/Robot/pelvis/right_elbow_link/visuals/right_elbow_link/right_elbow_link",
+        "material": "SilverShell",
+        "face_subsets": {
+          "G1MotorCover": 280,
+          "G1Shell": 1494
+        },
+        "subset_rule": "forearm motor cuff after existing local x=71 mm shoulder"
+      },
+      {
+        "mesh": "/World/Robot/pelvis/right_wrist_roll_link/visuals/right_wrist_roll_link/right_wrist_roll_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/right_wrist_pitch_link/visuals/right_wrist_pitch_link/right_wrist_pitch_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      },
+      {
+        "mesh": "/World/Robot/pelvis/right_wrist_yaw_link/visuals/right_wrist_yaw_link/right_wrist_yaw_link",
+        "material": "SilverShell",
+        "face_subsets": {},
+        "subset_rule": null
+      }
+    ],
+    "mesh_count": 34,
+    "official_urdf_sha256": "e1dc89366bf96aa33ba4ef211884f6d81320ddd2ac6f8b1ad82986e64008be31"
+  },
+  "d435_appearance": {
+    "reference_page": "https://www.realsenseai.com/products/depth-camera-d435i/",
+    "reference_image": "https://www.realsenseai.com/wp-content/uploads/2025/07/D435i.png",
+    "calibration": "Visual approximation from the official D435i product image; not manufacturer paint codes or measured optical coating data. Glass is an opaque appearance shader on existing CAD surfaces, not a refraction simulation. No new cover geometry is added.",
+    "materials": {
+      "Enclosure": {
+        "srgb_hex": "#BBC0C4",
+        "metallic": 0.65,
+        "roughness": 0.38,
+        "linear_rgb": [
+          0.4969329950608704,
+          0.5271151257058131,
+          0.5520114015120001
+        ]
+      },
+      "FrontGlass": {
+        "srgb_hex": "#12161B",
+        "metallic": 0.0,
+        "roughness": 0.16,
+        "clearcoat": 1.0,
+        "clearcoatRoughness": 0.08,
+        "linear_rgb": [
+          0.006048833022857054,
+          0.008023192985384994,
+          0.010960094006488246
+        ]
+      },
+      "LensGlass": {
+        "srgb_hex": "#10171A",
+        "metallic": 0.0,
+        "roughness": 0.09,
+        "clearcoat": 1.0,
+        "clearcoatRoughness": 0.06,
+        "linear_rgb": [
+          0.005181516702338386,
+          0.008568125618069307,
+          0.010329823029626936
+        ]
+      },
+      "ProjectorGlass": {
+        "srgb_hex": "#1B3026",
+        "metallic": 0.0,
+        "roughness": 0.15,
+        "clearcoat": 1.0,
+        "clearcoatRoughness": 0.08,
+        "linear_rgb": [
+          0.010960094006488246,
+          0.0295568344378088,
+          0.019382360956935723
+        ]
+      },
+      "OpticalRing": {
+        "srgb_hex": "#777C80",
+        "metallic": 0.8,
+        "roughness": 0.24,
+        "linear_rgb": [
+          0.184474994500441,
+          0.20155625379439707,
+          0.21586050011389926
+        ]
+      },
+      "Polymer": {
+        "srgb_hex": "#171A1E",
+        "metallic": 0.0,
+        "roughness": 0.48,
+        "linear_rgb": [
+          0.008568125618069307,
+          0.010329823029626936,
+          0.012983032342173012
+        ]
+      },
+      "ConnectorSteel": {
+        "srgb_hex": "#8F959A",
+        "metallic": 0.8,
+        "roughness": 0.3,
+        "linear_rgb": [
+          0.27467731206038465,
+          0.3005437944157765,
+          0.32314320911295075
+        ]
+      }
+    },
+    "reference_image_sha256": "dbd2de81399e0ce6dcd926cc8942619201ce0afeac19c220b12cb16f487a01da",
+    "bindings": {
+      "head": [
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_00/head_d435i_optics_00",
+          "cad_part": "00_0",
+          "material_faces": {
+            "Polymer": 126
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_01/head_d435i_optics_01",
+          "cad_part": "01_0",
+          "material_faces": {
+            "ConnectorSteel": 1416
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_02/head_d435i_optics_02",
+          "cad_part": "02_0",
+          "material_faces": {
+            "ConnectorSteel": 1416
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_03/head_d435i_optics_03",
+          "cad_part": "03_0",
+          "material_faces": {
+            "Polymer": 18498
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_04/head_d435i_optics_04",
+          "cad_part": "04_0",
+          "material_faces": {
+            "Polymer": 172
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_05/head_d435i_optics_05",
+          "cad_part": "05_0",
+          "material_faces": {
+            "Polymer": 112
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_06/head_d435i_optics_06",
+          "cad_part": "06_0",
+          "material_faces": {
+            "Polymer": 60
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_07/head_d435i_optics_07",
+          "cad_part": "07_0",
+          "material_faces": {
+            "Polymer": 20
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_08/head_d435i_optics_08",
+          "cad_part": "08_0",
+          "material_faces": {
+            "Polymer": 20
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_09/head_d435i_optics_09",
+          "cad_part": "09_0",
+          "material_faces": {
+            "Polymer": 45
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_10/head_d435i_optics_10",
+          "cad_part": "10_0",
+          "material_faces": {
+            "Polymer": 52
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_11/head_d435i_optics_11",
+          "cad_part": "11_0",
+          "material_faces": {
+            "Polymer": 172
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_12/head_d435i_optics_12",
+          "cad_part": "12_0",
+          "material_faces": {
+            "Polymer": 85880,
+            "ConnectorSteel": 367,
+            "OpticalRing": 10504,
+            "ProjectorGlass": 1689,
+            "LensGlass": 1743,
+            "FrontGlass": 4053
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_13/head_d435i_optics_13",
+          "cad_part": "12_1",
+          "material_faces": {
+            "Enclosure": 108051,
+            "Polymer": 1933
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_14/head_d435i_optics_14",
+          "cad_part": "12_2",
+          "material_faces": {
+            "ConnectorSteel": 541
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_15/head_d435i_optics_15",
+          "cad_part": "13_0",
+          "material_faces": {
+            "Polymer": 32
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_16/head_d435i_optics_16",
+          "cad_part": "14_0",
+          "material_faces": {
+            "Polymer": 8056
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_19/head_d435i_optics_19",
+          "cad_part": "17_0",
+          "material_faces": {
+            "Polymer": 40
+          }
+        }
+      ],
+      "left": [
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_00_0/d435i_visual_00_0",
+          "cad_part": "00_0",
+          "material_faces": {
+            "Polymer": 126
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_01_0/d435i_visual_01_0",
+          "cad_part": "01_0",
+          "material_faces": {
+            "ConnectorSteel": 1416
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_02_0/d435i_visual_02_0",
+          "cad_part": "02_0",
+          "material_faces": {
+            "ConnectorSteel": 1416
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_03_0/d435i_visual_03_0",
+          "cad_part": "03_0",
+          "material_faces": {
+            "Polymer": 18498
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_04_0/d435i_visual_04_0",
+          "cad_part": "04_0",
+          "material_faces": {
+            "Polymer": 172
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_05_0/d435i_visual_05_0",
+          "cad_part": "05_0",
+          "material_faces": {
+            "Polymer": 112
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_06_0/d435i_visual_06_0",
+          "cad_part": "06_0",
+          "material_faces": {
+            "Polymer": 60
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_07_0/d435i_visual_07_0",
+          "cad_part": "07_0",
+          "material_faces": {
+            "Polymer": 20
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_08_0/d435i_visual_08_0",
+          "cad_part": "08_0",
+          "material_faces": {
+            "Polymer": 20
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_09_0/d435i_visual_09_0",
+          "cad_part": "09_0",
+          "material_faces": {
+            "Polymer": 45
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_10_0/d435i_visual_10_0",
+          "cad_part": "10_0",
+          "material_faces": {
+            "Polymer": 52
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_11_0/d435i_visual_11_0",
+          "cad_part": "11_0",
+          "material_faces": {
+            "Polymer": 172
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_12_0/d435i_visual_12_0",
+          "cad_part": "12_0",
+          "material_faces": {
+            "Polymer": 81258,
+            "ConnectorSteel": 367,
+            "OpticalRing": 10352,
+            "ProjectorGlass": 1689,
+            "LensGlass": 3534,
+            "FrontGlass": 2800
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_12_1/d435i_visual_12_1",
+          "cad_part": "12_1",
+          "material_faces": {
+            "Enclosure": 98379,
+            "Polymer": 1621
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_12_2/d435i_visual_12_2",
+          "cad_part": "12_2",
+          "material_faces": {
+            "ConnectorSteel": 489
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_13_0/d435i_visual_13_0",
+          "cad_part": "13_0",
+          "material_faces": {
+            "Polymer": 32
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_14_0/d435i_visual_14_0",
+          "cad_part": "14_0",
+          "material_faces": {
+            "Polymer": 7250
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_15_0/d435i_visual_15_0",
+          "cad_part": "15_0",
+          "material_faces": {
+            "LensGlass": 582
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_16_0/d435i_visual_16_0",
+          "cad_part": "16_0",
+          "material_faces": {
+            "LensGlass": 712
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_17_0/d435i_visual_17_0",
+          "cad_part": "17_0",
+          "material_faces": {
+            "Polymer": 12
+          }
+        }
+      ],
+      "right": [
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_00_0/d435i_visual_00_0",
+          "cad_part": "00_0",
+          "material_faces": {
+            "Polymer": 126
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_01_0/d435i_visual_01_0",
+          "cad_part": "01_0",
+          "material_faces": {
+            "ConnectorSteel": 1416
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_02_0/d435i_visual_02_0",
+          "cad_part": "02_0",
+          "material_faces": {
+            "ConnectorSteel": 1416
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_03_0/d435i_visual_03_0",
+          "cad_part": "03_0",
+          "material_faces": {
+            "Polymer": 18498
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_04_0/d435i_visual_04_0",
+          "cad_part": "04_0",
+          "material_faces": {
+            "Polymer": 172
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_05_0/d435i_visual_05_0",
+          "cad_part": "05_0",
+          "material_faces": {
+            "Polymer": 112
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_06_0/d435i_visual_06_0",
+          "cad_part": "06_0",
+          "material_faces": {
+            "Polymer": 60
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_07_0/d435i_visual_07_0",
+          "cad_part": "07_0",
+          "material_faces": {
+            "Polymer": 20
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_08_0/d435i_visual_08_0",
+          "cad_part": "08_0",
+          "material_faces": {
+            "Polymer": 20
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_09_0/d435i_visual_09_0",
+          "cad_part": "09_0",
+          "material_faces": {
+            "Polymer": 45
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_10_0/d435i_visual_10_0",
+          "cad_part": "10_0",
+          "material_faces": {
+            "Polymer": 52
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_11_0/d435i_visual_11_0",
+          "cad_part": "11_0",
+          "material_faces": {
+            "Polymer": 172
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_12_0/d435i_visual_12_0",
+          "cad_part": "12_0",
+          "material_faces": {
+            "Polymer": 81258,
+            "ConnectorSteel": 367,
+            "OpticalRing": 10352,
+            "ProjectorGlass": 1689,
+            "LensGlass": 3534,
+            "FrontGlass": 2800
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_12_1/d435i_visual_12_1",
+          "cad_part": "12_1",
+          "material_faces": {
+            "Enclosure": 98379,
+            "Polymer": 1621
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_12_2/d435i_visual_12_2",
+          "cad_part": "12_2",
+          "material_faces": {
+            "ConnectorSteel": 489
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_13_0/d435i_visual_13_0",
+          "cad_part": "13_0",
+          "material_faces": {
+            "Polymer": 32
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_14_0/d435i_visual_14_0",
+          "cad_part": "14_0",
+          "material_faces": {
+            "Polymer": 7250
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_15_0/d435i_visual_15_0",
+          "cad_part": "15_0",
+          "material_faces": {
+            "LensGlass": 582
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_16_0/d435i_visual_16_0",
+          "cad_part": "16_0",
+          "material_faces": {
+            "LensGlass": 712
+          }
+        },
+        {
+          "mesh": "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_17_0/d435i_visual_17_0",
+          "cad_part": "17_0",
+          "material_faces": {
+            "Polymer": 12
+          }
+        }
+      ]
+    }
+  },
+  "finger_appearance": [
+    {
+      "mesh": "/World/Robot/pelvis/left_o6_thumb_metacarpals_base2/visuals/o6_left_thumb_metacarpals_base2/o6_left_thumb_metacarpals_base2",
+      "silver_faces": 0,
+      "graphite_faces": 13726
+    },
+    {
+      "mesh": "/World/Robot/pelvis/left_o6_thumb_metacarpals/visuals/o6_left_thumb_metacarpals/o6_left_thumb_metacarpals",
+      "silver_faces": 25058,
+      "graphite_faces": 3016
+    },
+    {
+      "mesh": "/World/Robot/pelvis/left_o6_thumb_distal/visuals/o6_left_thumb_distal/o6_left_thumb_distal",
+      "silver_faces": 9384,
+      "graphite_faces": 7076
+    },
+    {
+      "mesh": "/World/Robot/pelvis/left_o6_index_proximal/visuals/o6_left_index_proximal/o6_left_index_proximal",
+      "silver_faces": 6030,
+      "graphite_faces": 6776
+    },
+    {
+      "mesh": "/World/Robot/pelvis/left_o6_index_distal/visuals/o6_left_index_distal/o6_left_index_distal",
+      "silver_faces": 4531,
+      "graphite_faces": 7102
+    },
+    {
+      "mesh": "/World/Robot/pelvis/left_o6_middle_proximal/visuals/o6_left_middle_proximal/o6_left_middle_proximal",
+      "silver_faces": 6030,
+      "graphite_faces": 6776
+    },
+    {
+      "mesh": "/World/Robot/pelvis/left_o6_middle_distal/visuals/o6_left_middle_distal/o6_left_middle_distal",
+      "silver_faces": 4531,
+      "graphite_faces": 7102
+    },
+    {
+      "mesh": "/World/Robot/pelvis/left_o6_ring_proximal/visuals/o6_left_ring_proximal/o6_left_ring_proximal",
+      "silver_faces": 6030,
+      "graphite_faces": 6776
+    },
+    {
+      "mesh": "/World/Robot/pelvis/left_o6_ring_distal/visuals/o6_left_ring_distal/o6_left_ring_distal",
+      "silver_faces": 4531,
+      "graphite_faces": 7102
+    },
+    {
+      "mesh": "/World/Robot/pelvis/left_o6_pinky_proximal/visuals/o6_left_pinky_proximal/o6_left_pinky_proximal",
+      "silver_faces": 6030,
+      "graphite_faces": 6776
+    },
+    {
+      "mesh": "/World/Robot/pelvis/left_o6_pinky_distal/visuals/o6_left_pinky_distal/o6_left_pinky_distal",
+      "silver_faces": 4531,
+      "graphite_faces": 7102
+    },
+    {
+      "mesh": "/World/Robot/pelvis/right_o6_thumb_metacarpals_base2/visuals/o6_right_thumb_metacarpals_base2/o6_right_thumb_metacarpals_base2",
+      "silver_faces": 0,
+      "graphite_faces": 13612
+    },
+    {
+      "mesh": "/World/Robot/pelvis/right_o6_thumb_metacarpals/visuals/o6_right_thumb_metacarpals/o6_right_thumb_metacarpals",
+      "silver_faces": 25065,
+      "graphite_faces": 3011
+    },
+    {
+      "mesh": "/World/Robot/pelvis/right_o6_thumb_distal/visuals/o6_right_thumb_distal/o6_right_thumb_distal",
+      "silver_faces": 9342,
+      "graphite_faces": 7072
+    },
+    {
+      "mesh": "/World/Robot/pelvis/right_o6_index_proximal/visuals/o6_right_index_proximal/o6_right_index_proximal",
+      "silver_faces": 6026,
+      "graphite_faces": 6732
+    },
+    {
+      "mesh": "/World/Robot/pelvis/right_o6_index_distal/visuals/o6_right_index_distal/o6_right_index_distal",
+      "silver_faces": 4523,
+      "graphite_faces": 7084
+    },
+    {
+      "mesh": "/World/Robot/pelvis/right_o6_middle_proximal/visuals/o6_right_middle_proximal/o6_right_middle_proximal",
+      "silver_faces": 6026,
+      "graphite_faces": 6732
+    },
+    {
+      "mesh": "/World/Robot/pelvis/right_o6_middle_distal/visuals/o6_right_middle_distal/o6_right_middle_distal",
+      "silver_faces": 4523,
+      "graphite_faces": 7084
+    },
+    {
+      "mesh": "/World/Robot/pelvis/right_o6_ring_proximal/visuals/o6_right_ring_proximal/o6_right_ring_proximal",
+      "silver_faces": 6026,
+      "graphite_faces": 6732
+    },
+    {
+      "mesh": "/World/Robot/pelvis/right_o6_ring_distal/visuals/o6_right_ring_distal/o6_right_ring_distal",
+      "silver_faces": 4523,
+      "graphite_faces": 7084
+    },
+    {
+      "mesh": "/World/Robot/pelvis/right_o6_pinky_proximal/visuals/o6_right_pinky_proximal/o6_right_pinky_proximal",
+      "silver_faces": 6026,
+      "graphite_faces": 6732
+    },
+    {
+      "mesh": "/World/Robot/pelvis/right_o6_pinky_distal/visuals/o6_right_pinky_distal/o6_right_pinky_distal",
+      "silver_faces": 4523,
+      "graphite_faces": 7084
+    }
+  ],
+  "hand_shell_appearance": {
+    "srgb_hex": "#C4CCC7",
+    "linear_rgb": [
+      0.5520114015120001,
+      0.6038273388553378,
+      0.5711248294648731
+    ],
+    "metallic": 0.35,
+    "roughness": 0.38,
+    "prims": [
+      "/World/Robot/pelvis/left_o6_hand_base_link/visuals/o6_left_hand_base_link",
+      "/World/Robot/pelvis/right_o6_hand_base_link/visuals/o6_right_hand_base_link"
+    ],
+    "reference": "user real-hand photo; visual approximation"
+  },
+  "rgb_cameras": {
+    "head": {
+      "prim": "/World/Robot/pelvis/d435i_head_housing/d435i_head_rgb",
+      "optical_guide": "/World/Robot/pelvis/d435i_head_housing/d435i_head_rgb/OpticalGuide",
+      "optical_axis_length_m": 0.08,
+      "resolution": [
+        640,
+        480
+      ],
+      "intrinsics_px": {
+        "fx": 604.737670898438,
+        "fy": 604.221618652344,
+        "cx": 324.630462646484,
+        "cy": 253.83283996582
+      },
+      "optical_center_in_housing_m": [
+        0.03250000000000004,
+        1.1102230246251565e-16,
+        -0.004300000000000026
+      ],
+      "asset_camera_to_optical_site_center_error_m": 0.0,
+      "asset_camera_to_optical_site_forward_error": 3.3306690738754696e-16
+    },
+    "left": {
+      "prim": "/World/Robot/pelvis/d435i_left_housing/d435i_left_rgb",
+      "optical_guide": "/World/Robot/pelvis/d435i_left_housing/d435i_left_rgb/OpticalGuide",
+      "optical_axis_length_m": 0.08,
+      "resolution": [
+        640,
+        480
+      ],
+      "intrinsics_px": {
+        "fx": 604.737670898,
+        "fy": 604.221618652,
+        "cx": 324.63046264648,
+        "cy": 253.8328399658
+      },
+      "optical_center_in_housing_m": [
+        0.0325,
+        0.0,
+        -0.004300000000000012
+      ],
+      "asset_camera_to_optical_site_center_error_m": 0.0,
+      "asset_camera_to_optical_site_forward_error": 1.1102230246251565e-16
+    },
+    "right": {
+      "prim": "/World/Robot/pelvis/d435i_right_housing/d435i_right_rgb",
+      "optical_guide": "/World/Robot/pelvis/d435i_right_housing/d435i_right_rgb/OpticalGuide",
+      "optical_axis_length_m": 0.08,
+      "resolution": [
+        640,
+        480
+      ],
+      "intrinsics_px": {
+        "fx": 604.737670898,
+        "fy": 604.221618652,
+        "cx": 324.63046264648,
+        "cy": 253.8328399658
+      },
+      "optical_center_in_housing_m": [
+        0.032499999999999994,
+        0.0,
+        -0.004300000000000054
+      ],
+      "asset_camera_to_optical_site_center_error_m": 0.0,
+      "asset_camera_to_optical_site_forward_error": 1.1102230246251565e-16
+    }
+  },
+  "unresolved": [],
+  "mode": "static_asset_inspection",
+  "physics_task_validated": false
+}

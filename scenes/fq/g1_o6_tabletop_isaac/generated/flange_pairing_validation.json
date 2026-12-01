@@ -1,0 +1,102 @@
+{
+  "left": {
+    "camera_rear_to_plate_mm": 0.01932512634522965,
+    "rgb_forward_in_wrist": [
+      0.9999999801532556,
+      -0.00019158996924322456,
+      -5.465136858906484e-05
+    ],
+    "bracket_bores": [
+      {
+        "center_xz_mm": [
+          54.50000258752076,
+          -10.99979263241363
+        ],
+        "diameter_mm": 2.991637962421066
+      },
+      {
+        "center_xz_mm": [
+          54.50000258696924,
+          11.000205202869026
+        ],
+        "diameter_mm": 2.9916387227846872
+      }
+    ],
+    "flange_bores": [
+      {
+        "center_xz_mm": [
+          54.50001109707556,
+          -10.999951628966514
+        ],
+        "diameter_mm": 2.9957602489663895
+      },
+      {
+        "center_xz_mm": [
+          54.50001108856377,
+          11.000045255767375
+        ],
+        "diameter_mm": 2.9957611685026144
+      }
+    ],
+    "hole_axis_errors_mm": [
+      0.00015922410731955176,
+      0.0001601728829606144
+    ],
+    "flange_surface_samples": 9337,
+    "sampled_max_penetration_mm": 0.0,
+    "penetration_tolerance_mm": 0.01,
+    "bracket_watertight": true,
+    "flange_watertight": false,
+    "validation_scope": "USD meshes; bore fits and sampled surface signed distances; non-watertight right mesh prevents exact solid guarantee"
+  },
+  "right": {
+    "camera_rear_to_plate_mm": 0.019325126345343335,
+    "rgb_forward_in_wrist": [
+      0.9999999801532555,
+      0.0001915899692430739,
+      -5.4651371151681616e-05
+    ],
+    "bracket_bores": [
+      {
+        "center_xz_mm": [
+          54.50000214409074,
+          -11.00021317843968
+        ],
+        "diameter_mm": 2.9916381821069304
+      },
+      {
+        "center_xz_mm": [
+          54.50000214381848,
+          10.999784692375385
+        ],
+        "diameter_mm": 2.9916381900428193
+      }
+    ],
+    "flange_bores": [
+      {
+        "center_xz_mm": [
+          54.50001109707556,
+          -10.999951628966514
+        ],
+        "diameter_mm": 2.9957602489663895
+      },
+      {
+        "center_xz_mm": [
+          54.50001108856377,
+          11.000045255767375
+        ],
+        "diameter_mm": 2.9957611685026144
+      }
+    ],
+    "hole_axis_errors_mm": [
+      0.0002617026611449235,
+      0.00026071687654151047
+    ],
+    "flange_surface_samples": 9281,
+    "sampled_max_penetration_mm": 0.0,
+    "penetration_tolerance_mm": 0.01,
+    "bracket_watertight": false,
+    "flange_watertight": false,
+    "validation_scope": "USD meshes; bore fits and sampled surface signed distances; non-watertight right mesh prevents exact solid guarantee"
+  }
+}

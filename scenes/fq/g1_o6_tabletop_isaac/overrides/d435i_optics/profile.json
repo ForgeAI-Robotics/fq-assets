@@ -1,0 +1,65 @@
+{
+  "model": "D435i",
+  "status": "official nominal simulation geometry; not per-device calibrated extrinsics",
+  "housing_frame": "official D435 DAE mesh frame, front aluminium plane Z=0, +Z outward",
+  "centers_housing_m": {
+    "rgb": [
+      0.0325,
+      0,
+      -0.0043
+    ],
+    "depth": [
+      0.0175,
+      0,
+      -0.0043
+    ],
+    "ir2": [
+      -0.0325,
+      0,
+      -0.0043
+    ]
+  },
+  "optical_rotation_housing": [
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "gl_rotation_housing": [
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      -1
+    ]
+  ],
+  "stereo_baseline_m": 0.05,
+  "rgb_to_depth_lateral_offset_m": 0.015,
+  "sources": {
+    "urdf": "https://github.com/realsenseai/realsense-ros/blob/ros2-master/realsense2_description/urdf/_d435.urdf.xacro",
+    "datasheet": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf"
+  },
+  "urdf_sha256": "ae3f57e8d38b3a6d5cc9de059e4afe545e4b895717d638b75d2ad0642cfb7f1b",
+  "depth_zero_note": "4.2 mm behind front glass; glass 0.1 mm behind aluminium face. RGB shares this nominal depth only in URDF simulation model.",
+  "intrinsics_status": "existing reference intrinsics preserved; no live per-device calibration obtained"
+}

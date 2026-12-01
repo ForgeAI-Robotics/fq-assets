@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "fq:scenes/g1_o6_tabletop_isaac",
+  "version": "0.1.0",
+  "kind": "scene",
+  "name": "G1/O6 tabletop with nominal D435i optical frames",
+  "origin": "fq",
+  "units": "meter",
+  "up_axis": "Z",
+  "quaternion_order": "wxyz",
+  "upstream_origin": "Pinned FQ G1/O6, Unitree, LinkerHand and RealSense models with user-supplied wrist brackets and local assembly/material corrections",
+  "representations": {
+    "usd": "scenes/fq/g1_o6_tabletop_isaac/generated/g1_o6_white_table_basket.usda"
+  },
+  "source_commit": "ff084bcc5d2da7ed64936dff50a5e36f05e340c3",
+  "snapshot_dependencies": {
+    "fq:robots/g1_o6": "0.1.8",
+    "fq:objects/round_table": "0.1.3",
+    "fq:objects/coke_cn": "0.1.1",
+    "fq:articulated/photo_basket": "0.1.2",
+    "fq:cameras/realsense_d435i": "0.1.0"
+  },
+  "robot_included": true,
+  "physics_calibrated": false,
+  "capabilities": {
+    "isaac_asset_loading_validated": true,
+    "rgb_rendering_validated": true,
+    "optical_frames_validated_against_nominal_model": true,
+    "physics_task_validated": false,
+    "hardware_control_validated": false
+  },
+  "provenance": "scenes/fq/g1_o6_tabletop_isaac/latest_asset_selection.json",
+  "license_status": "See NOTICE.md and bundled provenance; no blanket relicensing",
+  "limitations": [
+    "Static inspection assembly; no trajectory replay, manipulation controller or Isaac Lab training environment included.",
+    "Official nominal camera layout and reference intrinsics, not individual device calibration.",
+    "Appearance approximated from official images and user reference photos.",
+    "Installation fit validated geometrically; physical grasping and hardware execution not validated."
+  ]
+}

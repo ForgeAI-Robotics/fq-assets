@@ -1,0 +1,21 @@
+{
+  "reference_pages": [
+    "https://www.unitree.com/g1/",
+    "https://shop.unitree.com/collections/humanoid-robot/products/unitree-g1",
+    "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.urdf"
+  ],
+  "reference_images": {
+    "unitree_g1_motion.jpg": "https://www.unitree.com/images/a20ba1ebc0724df8a8135744dee8bbea_2740x1720.jpg",
+    "unitree_g1_front.png": "https://www.unitree.com/images/87d23aa3708e4677aba22b14352bb779_2000x1470.png",
+    "unitree_g1_dimensions.jpg": "https://www.unitree.com/images/773f6a21c6764bc8bfd9da5f9d714ecf_3840x3600.jpg"
+  },
+  "calibration": "Visual approximation from official product imagery, not official paint codes or measured reflectance. sRGB base colors are converted to linear shader inputs. Original geometry, lights, exposure and O6 materials are preserved.",
+  "materials": {
+    "SilverShell": {"srgb_hex": "#B8BDC2", "metallic": 0.55, "roughness": 0.44},
+    "HeadGraphite": {"srgb_hex": "#24282D", "metallic": 0.15, "roughness": 0.32},
+    "DarkMechanism": {"srgb_hex": "#25282C", "metallic": 0.45, "roughness": 0.34},
+    "MotorCover": {"srgb_hex": "#25282C", "metallic": 0.5, "roughness": 0.28},
+    "FootRubber": {"srgb_hex": "#191C20", "metallic": 0.0, "roughness": 0.65},
+    "Logo": {"srgb_hex": "#292C30", "metallic": 0.1, "roughness": 0.4}
+  }
+}
