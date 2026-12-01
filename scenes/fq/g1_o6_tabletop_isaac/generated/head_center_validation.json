@@ -1,0 +1,36 @@
+{
+  "shell_aabb_center_y_torso_mm": 6.534781604727868e-07,
+  "shell_y_bounds_torso_mm": [
+    -44.87034425478804,
+    44.87034556174436
+  ],
+  "translation_torso_mm": [
+    0.0,
+    37.09471848797301,
+    0.0
+  ],
+  "shell_envelope_head_intersection_mm3": 0.0,
+  "shell_envelope_collider_intersections_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "slot_clearance_per_axis_mm": [
+    1.9999013543128967,
+    1.9999988824129096,
+    2.045299327373615
+  ],
+  "rgb_optical_position_torso_mm": [
+    42.57231395809405,
+    32.98198240289974,
+    404.5285944754533
+  ],
+  "rgb_forward_torso": [
+    0.7065212388919547,
+    0.03980274357486237,
+    -0.7065716386881736
+  ],
+  "scope": "simulation shell center and slot clearance; no new real-camera calibration"
+}

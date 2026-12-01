@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "fq:articulated/photo_basket",
+  "version": "0.1.2",
+  "kind": "articulated",
+  "units": "meter",
+  "up_axis": "Z",
+  "quaternion_order": "wxyz",
+  "origin": "fq",
+  "upstream_origin": "FQ authored from user-supplied photos and dimensions",
+  "provenance": "provenance/source_files.json",
+  "license_status": "See NOTICE.md; no blanket relicensing of upstream assets",
+  "representations": {
+    "mujoco": "assets/fq/photo_basket/basket_asset.xml",
+    "usd": "assets/fq/photo_basket/basket.usd"
+  },
+  "imported_from": "FQ additions to SIMPLE; not SIMPLE-native stock assets",
+  "original_manifest": "assets/fq/photo_basket/manifest.json",
+  "initial_joint_positions": {
+    "handle_right_hinge": -0.65,
+    "handle_left_hinge": -0.65
+  },
+  "joint_limits_rad": [
+    -0.65,
+    2.82
+  ],
+  "physics_calibrated": false,
+  "limitations": [
+    "Body nominal dimensions from BDO-6550 label; height excludes handles. Bottom, corners, handles and wall thickness are estimates.",
+    "Mass, inertia and friction are estimates; passive handle hinges."
+  ],
+  "calibration_record": "assets/fq/photo_basket/dimensions_update.json",
+  "dimensions_body_m": [
+    0.28,
+    0.19,
+    0.165
+  ],
+  "contact_policy": {
+    "engine": "MuJoCo",
+    "scope": "basket floor and segmented walls",
+    "priority": 2,
+    "solref": [
+      0.002,
+      1
+    ],
+    "solimp": [
+      0.98,
+      0.999,
+      0.0005
+    ],
+    "margin_m": 0.001,
+    "gap_m": 0,
+    "recommended_timestep_s": 0.0005,
+    "reason": "Override priority-1 can softness; numerical contact layer, not measured material compliance",
+    "multiccd_required": true
+  }
+}

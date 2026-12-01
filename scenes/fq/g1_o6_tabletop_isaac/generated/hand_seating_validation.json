@@ -1,0 +1,144 @@
+{
+  "left": {
+    "boss_tip_x_mm": 63.00003928833447,
+    "hand_seating_face_x_mm": 64.99983746197414,
+    "flange_face_x_mm": 64.99998599089064,
+    "counterbore_bottom_x_mm": 62.800005078315735,
+    "shoulder_gap_mm": -0.00014852891649752564,
+    "boss_height_mm": 1.9997981736396682,
+    "counterbore_depth_mm": 2.199980912574901,
+    "bottom_clearance_mm": 0.20003421001873534,
+    "boss_bore_pairs": [
+      {
+        "boss_center_yz_mm": [
+          -10.008454492088218,
+          -10.00321006950344
+        ],
+        "bore_center_yz_mm": [
+          -10.00060989056734,
+          -9.999503128300123
+        ],
+        "axis_offset_mm": 0.008676357882557178,
+        "boss_diameter_mm": 5.443978190132561,
+        "bore_diameter_mm": 5.89464189527956,
+        "minimum_radial_clearance_mm": 0.21665549469094234
+      },
+      {
+        "boss_center_yz_mm": [
+          -10.008335633525608,
+          9.994001844531015
+        ],
+        "bore_center_yz_mm": [
+          -10.000609990049362,
+          10.000496834186027
+        ],
+        "axis_offset_mm": 0.01009308960332602,
+        "boss_diameter_mm": 5.444020198914979,
+        "bore_diameter_mm": 5.894642000005461,
+        "minimum_radial_clearance_mm": 0.21521781094191492
+      },
+      {
+        "boss_center_yz_mm": [
+          9.990493364864205,
+          -10.001425648225757
+        ],
+        "bore_center_yz_mm": [
+          9.999958151444321,
+          -9.99989132200312
+        ],
+        "axis_offset_mm": 0.00958834406790969,
+        "boss_diameter_mm": 5.450027544234724,
+        "bore_diameter_mm": 5.8919739873656924,
+        "minimum_radial_clearance_mm": 0.21138487749757434
+      },
+      {
+        "boss_center_yz_mm": [
+          9.986863279405625,
+          9.989767381160211
+        ],
+        "bore_center_yz_mm": [
+          9.99994541281809,
+          9.999877029602183
+        ],
+        "axis_offset_mm": 0.01653321524210505,
+        "boss_diameter_mm": 5.450078389990181,
+        "bore_diameter_mm": 5.891865631299836,
+        "minimum_radial_clearance_mm": 0.20436040541272227
+      }
+    ],
+    "inserted_surface_samples": 406,
+    "sampled_max_penetration_mm": 0.0034492692670937686,
+    "scope": "four boss/bore fits and seating planes in USD; surface sampling, not solid boolean proof"
+  },
+  "right": {
+    "boss_tip_x_mm": 63.000039288334484,
+    "hand_seating_face_x_mm": 64.9998374580182,
+    "flange_face_x_mm": 64.99998599089064,
+    "counterbore_bottom_x_mm": 62.800005078315735,
+    "shoulder_gap_mm": -0.00014853287242999613,
+    "boss_height_mm": 1.9997981696837215,
+    "counterbore_depth_mm": 2.199980912574901,
+    "bottom_clearance_mm": 0.20003421001874955,
+    "boss_bore_pairs": [
+      {
+        "boss_center_yz_mm": [
+          -9.986663498096286,
+          -9.998633580123272
+        ],
+        "bore_center_yz_mm": [
+          -9.999958151444321,
+          -9.99989132200312
+        ],
+        "axis_offset_mm": 0.013354015211940922,
+        "boss_diameter_mm": 5.453542753888961,
+        "bore_diameter_mm": 5.8919739873656924,
+        "minimum_radial_clearance_mm": 0.20586160152642494
+      },
+      {
+        "boss_center_yz_mm": [
+          -9.990536341032959,
+          9.993660055603227
+        ],
+        "bore_center_yz_mm": [
+          -9.99994541281809,
+          9.999877029602183
+        ],
+        "axis_offset_mm": 0.011277473013110634,
+        "boss_diameter_mm": 5.449469638945665,
+        "bore_diameter_mm": 5.891865631299836,
+        "minimum_radial_clearance_mm": 0.20992052316397472
+      },
+      {
+        "boss_center_yz_mm": [
+          10.005432625835095,
+          -10.003185655915766
+        ],
+        "bore_center_yz_mm": [
+          10.000599970616305,
+          -9.999513588135068
+        ],
+        "axis_offset_mm": 0.006069484183169035,
+        "boss_diameter_mm": 5.444109129247062,
+        "bore_diameter_mm": 5.89462709632358,
+        "minimum_radial_clearance_mm": 0.21918949935509
+      },
+      {
+        "boss_center_yz_mm": [
+          10.009139920570588,
+          9.994468864508825
+        ],
+        "bore_center_yz_mm": [
+          10.00060010316033,
+          10.00048635037725
+        ],
+        "axis_offset_mm": 0.010446942977600057,
+        "boss_diameter_mm": 5.4477743455609025,
+        "bore_diameter_mm": 5.8946271966068435,
+        "minimum_radial_clearance_mm": 0.21297948254537047
+      }
+    ],
+    "inserted_surface_samples": 403,
+    "sampled_max_penetration_mm": 0.003452377749141533,
+    "scope": "four boss/bore fits and seating planes in USD; surface sampling, not solid boolean proof"
+  }
+}

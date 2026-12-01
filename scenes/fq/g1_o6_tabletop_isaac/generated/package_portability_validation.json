@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "non_importer_attributes_preserved": 11347,
+  "resolved_mesh_bindings_preserved": 182,
+  "dependency_layers": 10,
+  "external_dependencies": [],
+  "unresolved_dependencies": [],
+  "importer_default_materials": "6 MDL defaults converted to portable UsdPreviewSurface; final visual material bindings preserved",
+  "render": "Isaac Sim 5.1 headless overview, three RGB and optical inspection views passed",
+  "physics_task_validated": false
+}

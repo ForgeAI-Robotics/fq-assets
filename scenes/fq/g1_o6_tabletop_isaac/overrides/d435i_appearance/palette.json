@@ -1,0 +1,49 @@
+{
+  "reference_page": "https://www.realsenseai.com/products/depth-camera-d435i/",
+  "reference_image": "https://www.realsenseai.com/wp-content/uploads/2025/07/D435i.png",
+  "calibration": "Visual approximation from the official D435i product image; not manufacturer paint codes or measured optical coating data. Glass is an opaque appearance shader on existing CAD surfaces, not a refraction simulation. No new cover geometry is added.",
+  "materials": {
+    "Enclosure": {
+      "srgb_hex": "#BBC0C4",
+      "metallic": 0.65,
+      "roughness": 0.38
+    },
+    "FrontGlass": {
+      "srgb_hex": "#12161B",
+      "metallic": 0.0,
+      "roughness": 0.16,
+      "clearcoat": 1.0,
+      "clearcoatRoughness": 0.08
+    },
+    "LensGlass": {
+      "srgb_hex": "#10171A",
+      "metallic": 0.0,
+      "roughness": 0.09,
+      "clearcoat": 1.0,
+      "clearcoatRoughness": 0.06
+    },
+    "ProjectorGlass": {
+      "srgb_hex": "#1B3026",
+      "metallic": 0.0,
+      "roughness": 0.15,
+      "clearcoat": 1.0,
+      "clearcoatRoughness": 0.08
+    },
+    "OpticalRing": {
+      "srgb_hex": "#777C80",
+      "metallic": 0.8,
+      "roughness": 0.24
+    },
+    "Polymer": {
+      "srgb_hex": "#171A1E",
+      "metallic": 0.0,
+      "roughness": 0.48
+    },
+    "ConnectorSteel": {
+      "srgb_hex": "#8F959A",
+      "metallic": 0.8,
+      "roughness": 0.3
+    }
+  },
+  "reference_image_sha256": "dbd2de81399e0ce6dcd926cc8942619201ce0afeac19c220b12cb16f487a01da"
+}
