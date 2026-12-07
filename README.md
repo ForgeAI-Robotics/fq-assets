@@ -157,3 +157,7 @@ Eight textured Google scans (five backpacks, three small carry bags), with USD/M
 ## Airport supporting assets
 
 Six Fuel bags, three passenger/bag assemblies, native MuJoCo flexible sampling sheet and hinged supply box. [Details and limits](docs/airport_supporting_assets.md). Airport scene version unchanged.
+
+## 330 mL 无糖可乐铝罐 · coke_test
+
+`fq:objects/coke_test_astra` 0.1.0 为基于实拍视频和尺照重建的封口铝罐。Isaac Sim 6.2.0 可直接引用 USDZ，使用单个刚体和两个凸碰撞体。资产附 Blender 模型、GIMP 分层印刷图、PBR 贴图和逐帧复核记录。[资产、制作流程与原始 prompt](assets/fq/tabletop/coke_test_astra/README.md)
