@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "fq:scenes/g1_o6_head_pitch_inspection",
+  "version": "0.1.0",
+  "kind": "scene",
+  "units": "meter",
+  "up_axis": "Z",
+  "representations": {"usd": "robot.usdc"},
+  "prepare_command": "python prepare.py",
+  "physics_calibrated": false,
+  "scope": "Static inspection; native head recess and neck local-Y-only pitch alignment",
+  "license_status": "Inherited from ../../NOTICE.md; no blanket relicensing"
+}

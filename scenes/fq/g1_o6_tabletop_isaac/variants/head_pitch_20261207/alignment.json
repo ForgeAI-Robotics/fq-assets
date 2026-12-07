@@ -1,0 +1,98 @@
+{
+  "body_joint_names": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "waist_yaw_joint",
+    "waist_roll_joint",
+    "waist_pitch_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_joint",
+    "left_wrist_roll_joint",
+    "left_wrist_pitch_joint",
+    "left_wrist_yaw_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_joint",
+    "right_wrist_roll_joint",
+    "right_wrist_pitch_joint",
+    "right_wrist_yaw_joint"
+  ],
+  "body_q": [
+    0.08924359083175659,
+    0.07816143333911896,
+    0.12159841507673264,
+    0.1871030479669571,
+    -0.2174397110939026,
+    -0.04910598695278168,
+    0.009553291834890842,
+    -0.09759015589952469,
+    -0.15691284835338593,
+    0.2663927972316742,
+    -0.20042358338832855,
+    0.04556065425276756,
+    -0.027640873566269875,
+    0.018745027482509613,
+    0.13705198466777802,
+    0.26806315779685974,
+    0.24429842829704285,
+    -0.015471634455025196,
+    1.0670753717422485,
+    0.20990370213985443,
+    -0.0068669612519443035,
+    0.18029068410396576,
+    0.2589551508426666,
+    -0.26811107993125916,
+    0.01599894091486931,
+    1.07329523563385,
+    -0.11176488548517227,
+    0.01444099098443985,
+    -0.026077674701809883
+  ],
+  "root_quaternion_wxyz": [
+    0.999664090408234,
+    0.002943633059081975,
+    -0.025749478123696084,
+    7.582248455885454e-05
+  ],
+  "root_z_m": 0.7866429808620873,
+  "real_camera_angles_deg": [
+    49.83678546353497,
+    -3.392657683094772
+  ],
+  "sim_camera_angles_deg": [
+    49.83678546353503,
+    -2.312068219296215
+  ],
+  "difference_sim_minus_real_deg": [
+    5.684341886080802e-14,
+    1.0805894637985571
+  ],
+  "neck_pitch_correction_deg": 7.334424792148688,
+  "head_backward_tilt_deg": 2.6655752078513117,
+  "neck_local_rotation_vector_deg": [
+    7.269552829919434e-17,
+    7.334424792148693,
+    9.731093120077731e-17
+  ],
+  "constraint": "neck local Y only; no local X/Z rotation",
+  "head_camera_relative_transform_error": 2.220446049250313e-16,
+  "torso_gravity_fk_vs_body_imu_deg": 0.6314872799532988,
+  "angle_order": [
+    "RGB optical depression below horizontal (deg)",
+    "image roll atan2(up_x,-up_y) (deg)"
+  ],
+  "validation_scope": "static visual alignment; unvalidated dynamic joints/collisions; absolute yaw/XY not calibrated"
+}
