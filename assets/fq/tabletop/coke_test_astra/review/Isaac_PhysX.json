@@ -1,0 +1,25 @@
+{
+  "application": "Isaac Sim 6.2.0",
+  "engine": "PhysX CPU",
+  "step_hz": 120,
+  "steps": 360,
+  "initial_origin_height_m": 0.12,
+  "resting_origin_z_m": {
+    "upright": 0.00010165572166442871,
+    "side": 0.029162365943193436
+  },
+  "max_origin_motion_last_0.25s_m": 0.0,
+  "convex_collision_shapes": 2,
+  "resolved_texture_files": [
+    "0/Base_Code.png",
+    "0/Can_Print.png",
+    "0/Lid_Emboss.png",
+    "0/Metal_Finish.png",
+    "0/Print_Metallic.png",
+    "0/Print_Roughness.png"
+  ],
+  "mass_kg": 0.34299999475479126,
+  "passed": true,
+  "opposed_raycast_span_at_grip_height_m": 0.056267768144607544,
+  "tested_file": "Coke_330ml.usdz"
+}

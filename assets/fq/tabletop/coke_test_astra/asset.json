@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "fq:objects/coke_test_astra",
+  "version": "0.1.0",
+  "kind": "rigid",
+  "origin": "fq",
+  "upstream_origin": "User-captured coke_test video and ruler photographs; GPT-6.2 Astra reconstruction",
+  "units": "meter",
+  "up_axis": "Z",
+  "quaternion_order": "wxyz",
+  "physics_calibrated": false,
+  "provenance": "assets/fq/tabletop/coke_test_astra/README.md",
+  "dimensions_m": [
+    0.0581596,
+    0.0581596,
+    0.15
+  ],
+  "representations": {
+    "usd": "assets/fq/tabletop/coke_test_astra/Coke_330ml.usdz",
+    "usdc": "assets/fq/tabletop/coke_test_astra/Coke_330ml.usdc"
+  }
+}

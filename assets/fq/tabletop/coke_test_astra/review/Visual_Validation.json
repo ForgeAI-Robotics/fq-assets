@@ -1,0 +1,66 @@
+{
+  "review_resolution": [
+    270,
+    480
+  ],
+  "source_frames": 1047,
+  "sam_frames": 105,
+  "all_frames": {
+    "frames": 1047,
+    "iou_mean": 0.8481021031518624,
+    "iou_median": 0.875103,
+    "iou_min": 0.498489,
+    "visible_mask_covered_mean": 0.9880973849092645
+  },
+  "sam3_samples": {
+    "frames": 105,
+    "iou_mean": 0.8582570666666668,
+    "iou_median": 0.88538,
+    "iou_min": 0.588096,
+    "visible_mask_covered_mean": 0.9947983619047619
+  },
+  "unobstructed_build_views": {
+    "frames": 7,
+    "iou_mean": 0.9818028571428571,
+    "iou_median": 0.981874,
+    "iou_min": 0.976213,
+    "visible_mask_covered_mean": 0.9883044285714285
+  },
+  "additional_unobstructed_views": {
+    "frames": 25,
+    "iou_mean": 0.9721896,
+    "iou_median": 0.977968,
+    "iou_min": 0.857584,
+    "visible_mask_covered_mean": 0.9899454000000002
+  },
+  "additional_frames": [
+    5,
+    9,
+    14,
+    74,
+    78,
+    83,
+    88,
+    145,
+    153,
+    158,
+    162,
+    215,
+    222,
+    226,
+    273,
+    277,
+    283,
+    333,
+    337,
+    345,
+    348,
+    393,
+    398,
+    403,
+    407
+  ],
+  "minimum_iou_frame": 96,
+  "mask_method": "Timestamp sampling at 3 Hz, intervening masks propagated by bidirectional dense optical flow and image-based GrabCut (one-sided after the last sample). The model is rendered intact, including regions hidden by the hand.",
+  "landmark_method": "Mutual SIFT ratio matches at 270 x 480, without filtering by reprojection error. Reflections or repeated letters can produce outliers."
+}

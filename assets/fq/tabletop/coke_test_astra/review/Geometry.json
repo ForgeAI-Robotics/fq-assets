@@ -1,0 +1,44 @@
+{
+  "axis": "Z",
+  "unit": "m",
+  "default_prim": "/CokeCan",
+  "visual_bounds_mm": {
+    "min": [
+      -29.0798,
+      -29.0798,
+      0.0
+    ],
+    "max": [
+      29.0798,
+      29.0798,
+      150.0
+    ],
+    "size": [
+      58.1596,
+      58.1596,
+      150.0
+    ]
+  },
+  "graphics_meshes": [
+    {
+      "name": "CokeCan_Solid",
+      "vertices": 53310,
+      "polygons": 52547,
+      "triangles": 106624,
+      "edges_not_shared_by_two_faces": 0
+    }
+  ],
+  "collision_meshes": [
+    {
+      "name": "Body",
+      "points": 288,
+      "faces": 258
+    },
+    {
+      "name": "DoubleSeam",
+      "points": 128,
+      "faces": 98
+    }
+  ],
+  "physical_model": "sealed, filled rigid can"
+}
