@@ -1,0 +1,72 @@
+{
+  "translation_torso_m": [
+    0.0,
+    0.037094718487973015,
+    0.0
+  ],
+  "shell_aabb_center_y_before_mm": -37.09471848797301,
+  "shell_aabb_center_y_after_mm": 0.0,
+  "height_and_rotation_preserved": true,
+  "housing_position_torso_m": [
+    0.04694487726299925,
+    0.0006843121609794653,
+    0.4009957193853557
+  ],
+  "head_T_slot": [
+    [
+      -0.041062263414941416,
+      0.7064995452806606,
+      0.7065212544867012,
+      0.04298137726299925
+    ],
+    [
+      0.9990406777704866,
+      0.018260959131492546,
+      0.039802782961562644,
+      0.0006843121609794653
+    ],
+    [
+      0.015218892309536325,
+      0.7074778653002636,
+      -0.7065716208757984,
+      0.4549957193853557
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "cut_box_min_m": [
+    -0.047,
+    -0.0145,
+    -0.0271
+  ],
+  "cut_box_max_m": [
+    0.047,
+    0.0145,
+    0.2
+  ],
+  "original_head_sha256": "005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411",
+  "visual_mesh": "head_camera_slot_centered.STL",
+  "visual_watertight": true,
+  "removed_volume_fraction": 0.05709439283574069,
+  "pocket_intersection_volume_m3": 3.776434234408742e-13,
+  "collision_meshes": [
+    "head_camera_slot_centered_collision_1.STL",
+    "head_camera_slot_centered_collision_2.STL",
+    "head_camera_slot_centered_collision_3.STL",
+    "head_camera_slot_centered_collision_4.STL",
+    "head_camera_slot_centered_collision_5.STL"
+  ],
+  "geometry_status": "derived simulation pocket, not a measured physical head modification",
+  "mesh_sha256": {
+    "head_camera_slot_centered.STL": "01c9d489f518ac359b3d6fbb378fe248afbfb7758a1efd9ca60b8245409c8cec",
+    "head_camera_slot_centered_collision_1.STL": "bffacb2e4feae388d4138371d760f46cef55a34085e07d599da86a5ba8863626",
+    "head_camera_slot_centered_collision_2.STL": "bcd456c5ca8bddb5b16b96f3ee9bc2433c6a6915858528ec23985e07d393bfba",
+    "head_camera_slot_centered_collision_3.STL": "93909e0cbd8e1cc45b185b0396373ef7f5845ee2c6071a90f2ed6e7aa59299a8",
+    "head_camera_slot_centered_collision_4.STL": "ad52aa40c9f4708c702745ea304bccd9194af4875b90a9fbbbec49a54b183ccf",
+    "head_camera_slot_centered_collision_5.STL": "09b5b93f4813ba84bcfaf3ea09cad050c4632b25123d3bd6bd6db3c3f9c34f9e"
+  }
+}

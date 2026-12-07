@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "files": {
+    "textures/685a82c18b381f1c.mdl": "685a82c18b381f1cd29831490e4c356e61dbeac2d86803babc115cd6a4a845db",
+    "robot.usdc": "21746def2398248660e2169e28562252f76c7bd9ca69795e7dd1a908c6257627",
+    "robot.usdc.gz": "deda4a8c549e42e9c74f41e6143edc8defa236fa0faee933602abd53e04dacae"
+  },
+  "root_stage": "robot.usdc",
+  "flattened": true,
+  "compressed_payload": {
+    "archive": "robot.usdc.gz",
+    "bytes": 108920608,
+    "sha256": "21746def2398248660e2169e28562252f76c7bd9ca69795e7dd1a908c6257627"
+  },
+  "raw_sensor_recordings_included": false,
+  "static_joint_pose_included": true
+}

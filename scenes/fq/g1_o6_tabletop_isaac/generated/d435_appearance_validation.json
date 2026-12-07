@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "existing_attributes_unchanged": 11294,
+  "differences": [],
+  "camera_visual_meshes": 58,
+  "valid_material_partitions": [
+    "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_12/head_d435i_optics_12",
+    "/World/Robot/pelvis/d435i_head_housing/visuals/head_d435i_optics_13/head_d435i_optics_13",
+    "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_12_0/d435i_visual_12_0",
+    "/World/Robot/pelvis/d435i_left_housing/visuals/d435i_visual_12_1/d435i_visual_12_1",
+    "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_12_0/d435i_visual_12_0",
+    "/World/Robot/pelvis/d435i_right_housing/visuals/d435i_visual_12_1/d435i_visual_12_1"
+  ],
+  "unresolved_dependencies": [],
+  "scope": "appearance only; original geometry, transforms, intrinsics, clipping, collision and other material attributes preserved"
+}

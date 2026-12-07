@@ -1,0 +1,184 @@
+{
+  "calibration_status": "official nominal simulation geometry; not per-device calibrated extrinsics",
+  "official_urdf_profile_verified": true,
+  "views": {
+    "head": {
+      "frames": {
+        "rgb": {
+          "center_housing_mm": [
+            32.50000000000004,
+            1.1102230246251565e-13,
+            -4.2999999999998595
+          ],
+          "position_error_mm": 1.8385613884103545e-13,
+          "forward_housing": [
+            -3.087807787238717e-16,
+            -2.775557561562892e-16,
+            1.0
+          ],
+          "axis_vector_error": 4.151900373140113e-16,
+          "marker_error_mm": 0.0
+        },
+        "depth": {
+          "center_housing_mm": [
+            17.50000000000005,
+            1.1102230246251565e-13,
+            -4.2999999999997485
+          ],
+          "position_error_mm": 2.7920426888679813e-13,
+          "forward_housing": [
+            -3.087807787238717e-16,
+            -2.775557561562892e-16,
+            1.0
+          ],
+          "axis_vector_error": 4.151900373140113e-16,
+          "marker_error_mm": 0.0
+        },
+        "ir2": {
+          "center_housing_mm": [
+            -32.50000000000004,
+            0.0,
+            -4.2999999999997485
+          ],
+          "position_error_mm": 2.549571432390301e-13,
+          "forward_housing": [
+            -3.1051550219984847e-16,
+            -6.661338147750939e-16,
+            1.0
+          ],
+          "axis_vector_error": 7.34951791815792e-16,
+          "marker_error_mm": 0.0
+        }
+      },
+      "stereo_baseline_mm": 50.00000000000009,
+      "rgb_depth_offset_mm": 14.999999999999993,
+      "front_window_order": [
+        "IR2",
+        "IR TX (projector)",
+        "IR1 / native depth",
+        "RGB"
+      ],
+      "guides_excluded_from_sensor_render_by_default": true
+    },
+    "left": {
+      "frames": {
+        "rgb": {
+          "center_housing_mm": [
+            32.49999999999997,
+            1.3877787807814457e-14,
+            -4.300000000000026
+          ],
+          "position_error_mm": 4.049752731053163e-14,
+          "forward_housing": [
+            -1.1101552619893762e-16,
+            1.464936864831412e-21,
+            1.0
+          ],
+          "axis_vector_error": 1.1101552620860311e-16,
+          "marker_error_mm": 0.0
+        },
+        "depth": {
+          "center_housing_mm": [
+            17.50000000000007,
+            0.0,
+            -4.300000000000026
+          ],
+          "position_error_mm": 7.410741937918042e-14,
+          "forward_housing": [
+            -1.1101552619893762e-16,
+            1.464936864831412e-21,
+            1.0
+          ],
+          "axis_vector_error": 1.1101552620860311e-16,
+          "marker_error_mm": 0.0
+        },
+        "ir2": {
+          "center_housing_mm": [
+            -32.49999999999997,
+            1.3877787807814457e-14,
+            -4.3000000000000815
+          ],
+          "position_error_mm": 8.72377931052115e-14,
+          "forward_housing": [
+            0.0,
+            -1.224656687762651e-16,
+            1.0
+          ],
+          "axis_vector_error": 1.224656687762651e-16,
+          "marker_error_mm": 0.0
+        }
+      },
+      "stereo_baseline_mm": 50.00000000000004,
+      "rgb_depth_offset_mm": 14.999999999999902,
+      "front_window_order": [
+        "IR2",
+        "IR TX (projector)",
+        "IR1 / native depth",
+        "RGB"
+      ],
+      "guides_excluded_from_sensor_render_by_default": true
+    },
+    "right": {
+      "frames": {
+        "rgb": {
+          "center_housing_mm": [
+            32.49999999999997,
+            -1.3877787807814457e-14,
+            -4.3000000000000815
+          ],
+          "position_error_mm": 8.72377931052115e-14,
+          "forward_housing": [
+            1.110290787260937e-16,
+            1.153048414868293e-20,
+            1.0
+          ],
+          "axis_vector_error": 1.1102907932482e-16,
+          "marker_error_mm": 0.0
+        },
+        "depth": {
+          "center_housing_mm": [
+            17.50000000000007,
+            -1.3877787807814457e-14,
+            -4.300000000000026
+          ],
+          "position_error_mm": 7.539564046734035e-14,
+          "forward_housing": [
+            1.110290787260937e-16,
+            1.153048414868293e-20,
+            1.0
+          ],
+          "axis_vector_error": 1.1102907932482e-16,
+          "marker_error_mm": 0.0
+        },
+        "ir2": {
+          "center_housing_mm": [
+            -32.49999999999997,
+            -1.3877787807814457e-14,
+            -4.2999999999999705
+          ],
+          "position_error_mm": 4.2809376457803955e-14,
+          "forward_housing": [
+            6.776263578034403e-21,
+            -1.2245560281539095e-16,
+            1.0
+          ],
+          "axis_vector_error": 1.224556030028783e-16,
+          "marker_error_mm": 0.0
+        }
+      },
+      "stereo_baseline_mm": 50.00000000000004,
+      "rgb_depth_offset_mm": 14.999999999999902,
+      "front_window_order": [
+        "IR2",
+        "IR TX (projector)",
+        "IR1 / native depth",
+        "RGB"
+      ],
+      "guides_excluded_from_sensor_render_by_default": true
+    }
+  },
+  "sources": {
+    "urdf": "https://github.com/realsenseai/realsense-ros/blob/ros2-master/realsense2_description/urdf/_d435.urdf.xacro",
+    "datasheet": "https://www.realsenseai.com/wp-content/uploads/2026/03/RealSense-D400-Series-Datasheet-Mar-2026.pdf"
+  }
+}

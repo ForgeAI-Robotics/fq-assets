@@ -1,0 +1,7 @@
+{
+  "camera_transform_max_error": 0.0,
+  "local_absolute_paths": false,
+  "dependencies_resolved": true,
+  "isaac_sim_version": "5.1",
+  "headless_stage_open_passed": true
+}
