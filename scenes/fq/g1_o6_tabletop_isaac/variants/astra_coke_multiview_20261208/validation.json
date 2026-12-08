@@ -1,0 +1,16 @@
+{
+  "isaac_sim": "5.1",
+  "independent_packaged_scene_rendered": true,
+  "views": [
+    "scene_overview",
+    "coke_closeup",
+    "head_rgb",
+    "left_wrist_rgb"
+  ],
+  "external_machine_paths": 0,
+  "physics_started": false,
+  "sensor_resolution": [
+    640,
+    480
+  ]
+}

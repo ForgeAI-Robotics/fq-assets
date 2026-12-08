@@ -1,0 +1,6 @@
+scene.usdc
+runtime/
+render_status.json
+render_error.txt
+multiview_status.json
+__pycache__/
